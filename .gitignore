@@ -1,0 +1,1 @@
+# Large artifacts - avoid GitHub LFS limits\nmods/data/mutation-logger/mutations.log\ndist/session/\ndist/session-1/\n*.bug\n# Common ignores\n*.log\n.git/\n# OS generated files\n.DS_Store\nThumbs.db\n
