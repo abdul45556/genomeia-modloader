@@ -80,6 +80,7 @@ public final class InGameGui {
     private static Rect modsButtonRect;
     private static Rect closeButtonRect;
     private static List<String> logTail = List.of();
+    private static String activeModConfigId = null; // New field for mod-specific config menu
 
     private InGameGui() {}
 
@@ -240,6 +241,8 @@ public final class InGameGui {
         if (!Gdx.input.isButtonJustPressed(Input.Buttons.LEFT)) return;
         int mx = Gdx.input.getX();
         int my = Gdx.input.getY();
+        int screenW = Gdx.graphics.getWidth();
+        int screenH = Gdx.graphics.getHeight();
         if (modsButtonRect != null && modsButtonRect.contains(mx, my)) {
             visible = !visible;
             return;
@@ -259,18 +262,37 @@ public final class InGameGui {
                 return;
             }
         }
+        
+        // Handle Back button in Config view
+        if (activeModConfigId != null) {
+            // Assuming "Back" button at top left
+            Rect backRect = new Rect(16f, screenH - (16f + 34f), 60f, 28f);
+            if (backRect.contains(mx, my)) {
+                activeModConfigId = null;
+                return;
+            }
+        } else {
+            // Handle "Configure" buttons in List view
+            // (I'll add these buttons in drawPanel shortly)
+        }
+
         if (closeButtonRect != null && closeButtonRect.contains(mx, my)) {
             visible = false;
             return;
         }
-        for (Row row : rows) {
-            if (row.rect().contains(mx, my)) {
-                boolean now = !ModRuntime.instance().isEnabled(row.modId());
-                ModRuntime.instance().setEnabled(row.modId(), now);
-                System.out.println("[genomeia-modloader] in-game GUI: mod " + row.modId() + " enabled=" + now);
-                break;
+        
+        // Only allow enabling/disabling mods if NOT in config view
+        if (activeModConfigId == null) {
+            for (Row row : rows) {
+                if (row.rect().contains(mx, my)) {
+                    boolean now = !ModRuntime.instance().isEnabled(row.modId());
+                    ModRuntime.instance().setEnabled(row.modId(), now);
+                    System.out.println("[genomeia-modloader] in-game GUI: mod " + row.modId() + " enabled=" + now);
+                    break;
+                }
             }
         }
+
     }
 
     private static void updateSliderFromMouse(SliderHit hit) {
@@ -352,7 +374,21 @@ public final class InGameGui {
         // Header: title left, close button right
         float headerBaseline = glTop - pad - 24f;
         titleFont.setColor(withAlpha(Color.WHITE, alpha));
-        titleFont.draw(batch, "Genomeia Mod Loader", leftX, headerBaseline);
+        
+        if (activeModConfigId != null) {
+            // Draw Back button
+            float backSizeW = 60f, backSizeH = 28f;
+            float backX = leftX;
+            float backGlY = glTop - pad - backSizeH;
+            Rect backRect = new Rect(backX, screenH - (backGlY + backSizeH), backSizeW, backSizeH);
+            drawRounded(backX, backGlY, backSizeW, backSizeH, 7, withAlpha(hovering(backRect) ? BUTTON_OVER : BUTTON_UP, alpha));
+            drawCentered(buttonFont, "Back", backX + backSizeW / 2, backGlY + backSizeH / 2, withAlpha(Color.WHITE, alpha));
+            
+            titleFont.draw(batch, "Settings: " + activeModConfigId, leftX + backSizeW + pad, headerBaseline);
+        } else {
+            titleFont.draw(batch, "Genomeia Mod Loader", leftX, headerBaseline);
+        }
+        
         float closeSize = 28f;
         float closeX = panelX + panelW - pad - closeSize;
         float closeGlY = glTop - pad - closeSize + 4;
@@ -362,6 +398,8 @@ public final class InGameGui {
         drawCentered(bodyFont, "X", closeX + closeSize / 2, closeGlY + closeSize / 2, withAlpha(Color.WHITE, alpha));
 
         float cursorBelowTop = pad + headerH;
+        // ... (rest of drawPanel logic)
+
         cursorBelowTop = textLine(smallFont, leftX, glTop, cursorBelowTop,
                 "FPS " + Gdx.graphics.getFramesPerSecond() + "  |  " + mods.size() + " mods (" + countEnabled(mods) + " enabled)"
                         + "  |  " + ModRuntime.instance().transformerTargetCount() + " hooked classes",
@@ -372,67 +410,60 @@ public final class InGameGui {
 
         cursorBelowTop = textLine(smallFont, leftX, glTop, cursorBelowTop, "LOADED MODS", withAlpha(TEXT_DIM, alpha));
         cursorBelowTop += 8f;
-        rows.clear();
-        boolHits.clear();
-        sliderHits.clear();
-        if (mods.isEmpty()) {
-            cursorBelowTop = textLine(bodyFont, leftX, glTop, cursorBelowTop, "(no mods loaded)", withAlpha(Color.YELLOW, alpha));
-        }
-        for (ModRuntime.LoadedMod mod : mods) {
-            float rowGlTop = glTop - cursorBelowTop;
-            float rowGlY = rowGlTop - rowH;
-            Rect rowRect = new Rect(panelX + pad - 6, screenH - rowGlTop, panelW - 2 * pad + 12, rowH);
-            rows.add(new Row(rowRect, mod.id()));
-            Color rowFill = hovering(rowRect) ? ROW_HOVER : (rows.size() % 2 == 0 ? ROW_ALT : BUTTON_UP);
-            drawRounded(panelX + pad - 6, rowGlY, panelW - 2 * pad + 12, rowH, 8, withAlpha(rowFill, alpha));
-
-            // checkbox
-            float cbSize = 20f;
-            float cbX = leftX + 6;
-            float cbY = rowGlY + (rowH - cbSize) / 2;
-            drawCheckbox(cbX, cbY, cbSize, mod.enabled(), alpha);
-
-            bodyFont.setColor(withAlpha(Color.WHITE, alpha));
-            bodyFont.draw(batch, fit(mod.name(), 34), cbX + cbSize + 12, rowGlY + rowH - 12);
-            smallFont.setColor(withAlpha(TEXT_DIM, alpha));
-            smallFont.draw(batch, fit("v" + mod.version() + "  ·  " + mod.id(), 44), cbX + cbSize + 12, rowGlY + 15);
-            cursorBelowTop += rowH + 6f;
-
-            // per-mod settings (boolean toggles and sliders registered via ModContext)
-            for (ModRuntime.Setting setting : ModRuntime.instance().settingsFor(mod.id())) {
-                if (setting.type() == ModRuntime.SettingType.BOOLEAN) {
-                    float areaH = 30f;
-                    float areaGlTop = glTop - cursorBelowTop;
-                    Rect hit = new Rect(leftX + 6, screenH - areaGlTop, panelW - 2 * pad - 12, areaH);
-                    boolHits.add(new BoolHit(hit, setting.modId(), setting.key()));
-                    drawCheckbox(leftX + 8, areaGlTop - 22, 18f, setting.value() != 0d, alpha);
-                    smallFont.setColor(withAlpha(Color.WHITE, alpha));
-                    smallFont.draw(batch, fit(setting.label(), 52), leftX + 36, areaGlTop - 10);
-                    cursorBelowTop += areaH;
-                } else {
-                    float areaH = 38f;
-                    float areaGlTop = glTop - cursorBelowTop;
-                    float trackX = leftX + 150f;
-                    float trackW = 170f;
-                    Rect hit = new Rect(trackX - 10, screenH - areaGlTop, trackW + 20, areaH);
-                    sliderHits.add(new SliderHit(hit, trackX, trackW, setting));
-                    smallFont.setColor(withAlpha(Color.WHITE, alpha));
-                    smallFont.draw(batch, fit(setting.label(), 24), leftX + 6, areaGlTop - 12);
-                    float centerY = areaGlTop - areaH / 2;
-                    double frac = setting.max() == setting.min() ? 0d
-                            : (setting.value() - setting.min()) / (setting.max() - setting.min());
-                    frac = Math.max(0d, Math.min(1d, frac));
-                    drawRounded(trackX, centerY - 6, trackW, 12, 6, withAlpha(INSET_BG, alpha));
-                    if (frac > 0.01) drawRounded(trackX, centerY - 6, Math.max(12f, (float) frac * trackW), 12, 6, withAlpha(ACCENT, alpha));
-                    float thumbX = trackX + (float) frac * trackW;
-                    drawRounded(thumbX - 10, centerY - 10, 20, 20, 6, withAlpha(Color.WHITE, alpha));
-                    drawRounded(thumbX - 4, centerY - 4, 8, 8, 4, withAlpha(ACCENT, alpha));
-                    smallFont.setColor(withAlpha(Color.WHITE, alpha));
-                    smallFont.draw(batch, formatSettingValue(setting), trackX + trackW + 14, centerY + 5);
-                    cursorBelowTop += areaH;
+        if (activeModConfigId != null) {
+            // Draw only settings for the active mod
+            ModRuntime.LoadedMod mod = null;
+            for (ModRuntime.LoadedMod m : mods) {
+                if (m.id().equals(activeModConfigId)) {
+                    mod = m;
+                    break;
                 }
             }
+            if (mod != null) {
+                cursorBelowTop = drawModSettings(mod, leftX, glTop, cursorBelowTop, panelW, pad, alpha);
+            }
+        } else {
+            // Draw list of mods
+            rows.clear();
+            boolHits.clear();
+            sliderHits.clear();
+            if (mods.isEmpty()) {
+                cursorBelowTop = textLine(bodyFont, leftX, glTop, cursorBelowTop, "(no mods loaded)", withAlpha(Color.YELLOW, alpha));
+            }
+            for (ModRuntime.LoadedMod mod : mods) {
+                float rowGlTop = glTop - cursorBelowTop;
+                float rowGlY = rowGlTop - rowH;
+                Rect rowRect = new Rect(panelX + pad - 6, screenH - rowGlTop, panelW - 2 * pad + 12, rowH);
+                rows.add(new Row(rowRect, mod.id()));
+                Color rowFill = hovering(rowRect) ? ROW_HOVER : (rows.size() % 2 == 0 ? ROW_ALT : BUTTON_UP);
+                drawRounded(panelX + pad - 6, rowGlY, panelW - 2 * pad + 12, rowH, 8, withAlpha(rowFill, alpha));
+
+                // checkbox
+                float cbSize = 20f;
+                float cbX = leftX + 6;
+                float cbY = rowGlY + (rowH - cbSize) / 2;
+                drawCheckbox(cbX, cbY, cbSize, mod.enabled(), alpha);
+
+                bodyFont.setColor(withAlpha(Color.WHITE, alpha));
+                bodyFont.draw(batch, fit(mod.name(), 34), cbX + cbSize + 12, rowGlY + rowH - 12);
+                smallFont.setColor(withAlpha(TEXT_DIM, alpha));
+                smallFont.draw(batch, fit("v" + mod.version() + "  ·  " + mod.id(), 44), cbX + cbSize + 12, rowGlY + 15);
+                
+                // Configure Button
+                float configW = 80f;
+                float configX = panelX + panelW - pad - configW - 6;
+                Rect configRect = new Rect(configX, screenH - rowGlTop, configW, rowH - 6);
+                drawRounded(configX, rowGlY + 3, configW, rowH - 6, 6, withAlpha(hovering(configRect) ? BUTTON_OVER : ACCENT, alpha));
+                drawCentered(smallFont, "Configure", configX + configW / 2, rowGlY + rowH / 2, withAlpha(Color.WHITE, alpha));
+                
+                if (Gdx.input.isButtonJustPressed(Input.Buttons.LEFT) && hovering(configRect)) {
+                    activeModConfigId = mod.id();
+                }
+
+                cursorBelowTop += rowH + 6f;
+            }
         }
+
 
         cursorBelowTop = textLine(smallFont, leftX, glTop, cursorBelowTop, "RECENT LOG", withAlpha(TEXT_DIM, alpha));
         cursorBelowTop += 8f;
@@ -550,5 +581,73 @@ public final class InGameGui {
         if (text == null) return "";
         String singleLine = text.replace('\n', ' ').replace('\r', ' ');
         return singleLine.length() <= maxChars ? singleLine : singleLine.substring(0, maxChars - 1) + "~";
+    }
+
+    private static float drawModSettings(ModRuntime.LoadedMod mod, float leftX, float glTop, float cursorBelowTop, float panelW, float pad, float alpha) {
+        ModRuntime rm = ModRuntime.instance();
+        List<ModRuntime.Setting> settings = rm.settingsFor(mod.id());
+        
+        int screenH = Gdx.graphics.getHeight();
+        
+        float backSizeW = 60f, backSizeH = 28f;
+        Rect backRect = new Rect(leftX, screenH - (glTop - pad - backSizeH), backSizeW, backSizeH);
+        if (hovering(backRect)) {
+            drawRounded(leftX, backRect.yTop, backSizeW, backSizeH, 7, withAlpha(BUTTON_OVER, alpha));
+        } else {
+            drawRounded(leftX, backRect.yTop, backSizeW, backSizeH, 7, withAlpha(BUTTON_UP, alpha));
+        }
+        drawCentered(buttonFont, "Back", leftX + backSizeW / 2, backRect.yTop + backSizeH / 2, withAlpha(Color.WHITE, alpha));
+        
+        float titleX = leftX + backSizeW + pad;
+        titleFont.setColor(withAlpha(Color.WHITE, alpha));
+        titleFont.draw(batch, "Settings: " + mod.id(), titleX, glTop - pad - 24f);
+        
+        cursorBelowTop = textLine(smallFont, leftX, glTop, cursorBelowTop, "Loaded mod settings", withAlpha(TEXT_DIM, alpha));
+        cursorBelowTop += 8f;
+        
+        if (settings.isEmpty()) {
+            cursorBelowTop = textLine(bodyFont, leftX, glTop, cursorBelowTop, "(no settings for this mod)", withAlpha(Color.YELLOW, alpha));
+        } else {
+            for (ModRuntime.Setting setting : settings) {
+                if (setting.type() == ModRuntime.SettingType.BOOLEAN) {
+                    float areaH = 30f;
+                    float areaGlTop = glTop - cursorBelowTop;
+                    Rect hit = new Rect(leftX + 6, screenH - areaGlTop, panelW - 2 * pad - 12, areaH);
+                    boolHits.add(new BoolHit(hit, setting.modId(), setting.key()));
+                    drawCheckbox(leftX + 8, areaGlTop - 22, 18f, setting.value() != 0d, alpha);
+                    smallFont.setColor(withAlpha(Color.WHITE, alpha));
+                    smallFont.draw(batch, fit(setting.label(), 52), leftX + 36, areaGlTop - 10);
+                    cursorBelowTop += areaH;
+                } else {
+                    float areaH = 38f;
+                    float areaGlTop = glTop - cursorBelowTop;
+                    float trackX = leftX + 150f;
+                    float trackW = panelW - 2 * leftX - 250f;
+                    if (trackW < 80f) trackW = 170f;
+                    Rect hit = new Rect(trackX - 10, screenH - areaGlTop, trackW + 20, areaH);
+                    sliderHits.add(new SliderHit(hit, trackX, trackW, setting));
+                    smallFont.setColor(withAlpha(Color.WHITE, alpha));
+                    smallFont.draw(batch, fit(setting.label(), 24), leftX + 6, areaGlTop - 12);
+                    float centerY = areaGlTop - areaH / 2;
+                    double frac = setting.max() == setting.min() ? 0d
+                            : (setting.value() - setting.min()) / (setting.max() - setting.min());
+                    frac = Math.max(0d, Math.min(1d, frac));
+                    drawRounded(trackX, centerY - 6, trackW, 12, 6, withAlpha(INSET_BG, alpha));
+                    if (frac > 0.01) drawRounded(trackX, centerY - 6, Math.max(12f, (float) frac * trackW), 12, 6, withAlpha(ACCENT, alpha));
+                    float thumbX = trackX + (float) frac * trackW;
+                    drawRounded(thumbX - 10, centerY - 10, 20, 20, 6, withAlpha(Color.WHITE, alpha));
+                    drawRounded(thumbX - 4, centerY - 4, 8, 8, 4, withAlpha(ACCENT, alpha));
+                    smallFont.setColor(withAlpha(Color.WHITE, alpha));
+                    smallFont.draw(batch, formatSettingValue(setting), trackX + trackW + 14, centerY + 5);
+                    cursorBelowTop += areaH;
+                }
+            }
+        }
+        
+        cursorBelowTop += 4f;
+        smallFont.setColor(withAlpha(TEXT_DIM, alpha));
+        smallFont.draw(batch, "Click a setting to change \u2022 Click Back to return to mod list", leftX + 6, glTop - 16);
+        
+        return cursorBelowTop;
     }
 }
