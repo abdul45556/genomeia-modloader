@@ -1,0 +1,1364 @@
+2026-12-24 11:29:25 [INFO] [bootstrap] Genomeia mod loader starting
+2026-12-24 11:29:25 [INFO] [bootstrap] gameDir=C:\Users\abdul\Downloads\genomeia-windows
+2026-12-24 11:29:25 [INFO] [bootstrap] modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 11:29:25 [INFO] [bootstrap] gameJar=Genomeia-0.2.4.jar
+2026-12-24 11:29:25 [INFO] [bootstrap] found 2 mod(s)
+2026-12-24 11:29:25 [INFO] [hello-mod] loading mod 'Hello Mod' v1.0.0 entrypoint=example.hellomod.HelloMod
+2026-12-24 11:29:25 [INFO] [hello-mod] Hello from HelloMod! gameDir=C:\Users\abdul\Downloads\genomeia-windows modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 11:29:25 [INFO] [hello-mod] wrote C:\Users\abdul\genomeia-modloader\mods\data\hello-mod\hello.txt
+2026-12-24 11:29:25 [INFO] [hello-mod] loaded OK
+2026-12-24 11:29:25 [INFO] [mutation-logger] loading mod 'Mutation Logger' v1.0.0 entrypoint=example.mutationlogger.MutationLoggerMod
+2026-12-24 11:29:25 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 11:29:25 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.mutationlogger.MutationLoggerHooks.onMutateCell()V
+2026-12-24 11:29:25 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.CellSystem
+2026-12-24 11:29:25 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.CellSystem.genomicTransformations(II)V -> example.mutationlogger.MutationLoggerHooks.onGenomicTransformations()V
+2026-12-24 11:29:25 [INFO] [mutation-logger] MutationLogger hooks registered
+2026-12-24 11:29:25 [INFO] [mutation-logger] loaded OK
+2026-12-24 11:29:25 [INFO] [bootstrap] transformers registered: {io.github.some_example_name.old.systems.genomics.MutateManager=1, io.github.some_example_name.old.systems.genomics.CellSystem=1}
+2026-12-24 11:29:25 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.MutateManager with 1 transformer(s), applied=1
+2026-12-24 11:29:25 [INFO] [dry-run] loaded io.github.some_example_name.old.systems.genomics.MutateManager transformsApplied=1
+2026-12-24 11:29:25 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.CellSystem with 1 transformer(s), applied=1
+2026-12-24 11:29:25 [INFO] [dry-run] loaded io.github.some_example_name.old.systems.genomics.CellSystem transformsApplied=1
+2026-12-24 11:29:25 [INFO] [dry-run] OK mods=2 targets=2 transformsApplied=2
+2026-12-24 11:29:31 [INFO] [bootstrap] Genomeia mod loader starting
+2026-12-24 11:29:31 [INFO] [bootstrap] gameDir=C:\Users\abdul\Downloads\genomeia-windows
+2026-12-24 11:29:31 [INFO] [bootstrap] modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 11:29:31 [INFO] [bootstrap] gameJar=Genomeia-0.2.4.jar
+2026-12-24 11:29:31 [INFO] [bootstrap] found 2 mod(s)
+2026-12-24 11:29:31 [INFO] [hello-mod] loading mod 'Hello Mod' v1.0.0 entrypoint=example.hellomod.HelloMod
+2026-12-24 11:29:31 [INFO] [hello-mod] Hello from HelloMod! gameDir=C:\Users\abdul\Downloads\genomeia-windows modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 11:29:31 [INFO] [hello-mod] wrote C:\Users\abdul\genomeia-modloader\mods\data\hello-mod\hello.txt
+2026-12-24 11:29:31 [INFO] [hello-mod] loaded OK
+2026-12-24 11:29:31 [INFO] [mutation-logger] loading mod 'Mutation Logger' v1.0.0 entrypoint=example.mutationlogger.MutationLoggerMod
+2026-12-24 11:29:31 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 11:29:31 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.mutationlogger.MutationLoggerHooks.onMutateCell()V
+2026-12-24 11:29:31 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.CellSystem
+2026-12-24 11:29:31 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.CellSystem.genomicTransformations(II)V -> example.mutationlogger.MutationLoggerHooks.onGenomicTransformations()V
+2026-12-24 11:29:31 [INFO] [mutation-logger] MutationLogger hooks registered
+2026-12-24 11:29:31 [INFO] [mutation-logger] loaded OK
+2026-12-24 11:29:31 [INFO] [bootstrap] transformers registered: {io.github.some_example_name.old.systems.genomics.MutateManager=1, io.github.some_example_name.old.systems.genomics.CellSystem=1}
+2026-12-24 11:29:31 [INFO] [bootstrap] launching game main class io.github.some_example_name.lwjgl3.Lwjgl3Launcher through mod classloader
+2026-12-24 11:29:32 [ERROR] [bootstrap] game main threw: java.lang.NullPointerException: Cannot invoke "java.net.URL.toURI()" because the return value of "java.security.CodeSource.getLocation()" is null
+2026-12-24 11:29:32 [ERROR] [bootstrap] loader failed, launching game without mods
+2026-12-24 11:30:26 [INFO] [bootstrap] Genomeia mod loader starting
+2026-12-24 11:30:26 [INFO] [bootstrap] gameDir=C:\Users\abdul\Downloads\genomeia-windows
+2026-12-24 11:30:26 [INFO] [bootstrap] modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 11:30:26 [INFO] [bootstrap] gameJar=Genomeia-0.2.4.jar
+2026-12-24 11:30:26 [INFO] [bootstrap] found 2 mod(s)
+2026-12-24 11:30:26 [INFO] [hello-mod] loading mod 'Hello Mod' v1.0.0 entrypoint=example.hellomod.HelloMod
+2026-12-24 11:30:26 [INFO] [hello-mod] Hello from HelloMod! gameDir=C:\Users\abdul\Downloads\genomeia-windows modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 11:30:26 [INFO] [hello-mod] wrote C:\Users\abdul\genomeia-modloader\mods\data\hello-mod\hello.txt
+2026-12-24 11:30:26 [INFO] [hello-mod] loaded OK
+2026-12-24 11:30:26 [INFO] [mutation-logger] loading mod 'Mutation Logger' v1.0.0 entrypoint=example.mutationlogger.MutationLoggerMod
+2026-12-24 11:30:26 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 11:30:26 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.mutationlogger.MutationLoggerHooks.onMutateCell()V
+2026-12-24 11:30:26 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.CellSystem
+2026-12-24 11:30:26 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.CellSystem.genomicTransformations(II)V -> example.mutationlogger.MutationLoggerHooks.onGenomicTransformations()V
+2026-12-24 11:30:26 [INFO] [mutation-logger] MutationLogger hooks registered
+2026-12-24 11:30:26 [INFO] [mutation-logger] loaded OK
+2026-12-24 11:30:26 [INFO] [bootstrap] transformers registered: {io.github.some_example_name.old.systems.genomics.MutateManager=1, io.github.some_example_name.old.systems.genomics.CellSystem=1}
+2026-12-24 11:30:26 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.MutateManager with 1 transformer(s), applied=1
+2026-12-24 11:30:26 [INFO] [dry-run] loaded io.github.some_example_name.old.systems.genomics.MutateManager transformsApplied=1
+2026-12-24 11:30:26 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.CellSystem with 1 transformer(s), applied=1
+2026-12-24 11:30:26 [INFO] [dry-run] loaded io.github.some_example_name.old.systems.genomics.CellSystem transformsApplied=1
+2026-12-24 11:30:26 [INFO] [dry-run] OK mods=2 targets=2 transformsApplied=2
+2026-12-24 11:30:29 [INFO] [bootstrap] Genomeia mod loader starting
+2026-12-24 11:30:29 [INFO] [bootstrap] gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test
+2026-12-24 11:30:29 [INFO] [bootstrap] modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 11:30:29 [INFO] [bootstrap] gameJar=Genomeia-0.2.4.jar
+2026-12-24 11:30:29 [INFO] [bootstrap] found 2 mod(s)
+2026-12-24 11:30:29 [INFO] [hello-mod] loading mod 'Hello Mod' v1.0.0 entrypoint=example.hellomod.HelloMod
+2026-12-24 11:30:29 [INFO] [hello-mod] Hello from HelloMod! gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 11:30:29 [INFO] [hello-mod] wrote C:\Users\abdul\genomeia-modloader\mods\data\hello-mod\hello.txt
+2026-12-24 11:30:29 [INFO] [hello-mod] loaded OK
+2026-12-24 11:30:29 [INFO] [mutation-logger] loading mod 'Mutation Logger' v1.0.0 entrypoint=example.mutationlogger.MutationLoggerMod
+2026-12-24 11:30:29 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 11:30:29 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.mutationlogger.MutationLoggerHooks.onMutateCell()V
+2026-12-24 11:30:29 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.CellSystem
+2026-12-24 11:30:29 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.CellSystem.genomicTransformations(II)V -> example.mutationlogger.MutationLoggerHooks.onGenomicTransformations()V
+2026-12-24 11:30:29 [INFO] [mutation-logger] MutationLogger hooks registered
+2026-12-24 11:30:29 [INFO] [mutation-logger] loaded OK
+2026-12-24 11:30:29 [INFO] [bootstrap] transformers registered: {io.github.some_example_name.old.systems.genomics.MutateManager=1, io.github.some_example_name.old.systems.genomics.CellSystem=1}
+2026-12-24 11:30:29 [INFO] [bootstrap] launching game main class io.github.some_example_name.lwjgl3.Lwjgl3Launcher through mod classloader
+2026-12-24 11:30:30 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.MutateManager with 1 transformer(s), applied=1
+2026-12-24 11:30:30 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.CellSystem with 1 transformer(s), applied=1
+2026-12-24 11:34:41 [INFO] [bootstrap] Genomeia mod loader starting
+2026-12-24 11:34:41 [INFO] [bootstrap] gameDir=C:\Users\abdul\Downloads\genomeia-windows
+2026-12-24 11:34:41 [INFO] [bootstrap] modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 11:34:41 [INFO] [bootstrap] gameJar=Genomeia-0.2.4.jar
+2026-12-24 11:34:41 [INFO] [bootstrap] found 2 mod(s)
+2026-12-24 11:34:41 [INFO] [hello-mod] loading mod 'Hello Mod' v1.0.0 entrypoint=example.hellomod.HelloMod
+2026-12-24 11:34:41 [INFO] [hello-mod] Hello from HelloMod! gameDir=C:\Users\abdul\Downloads\genomeia-windows modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 11:34:41 [INFO] [hello-mod] wrote C:\Users\abdul\genomeia-modloader\mods\data\hello-mod\hello.txt
+2026-12-24 11:34:41 [INFO] [hello-mod] loaded OK
+2026-12-24 11:34:41 [INFO] [mutation-logger] loading mod 'Mutation Logger' v1.0.0 entrypoint=example.mutationlogger.MutationLoggerMod
+2026-12-24 11:34:41 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 11:34:41 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.mutationlogger.MutationLoggerHooks.onMutateCell()V
+2026-12-24 11:34:41 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.CellSystem
+2026-12-24 11:34:41 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.CellSystem.genomicTransformations(II)V -> example.mutationlogger.MutationLoggerHooks.onGenomicTransformations()V
+2026-12-24 11:34:41 [INFO] [mutation-logger] MutationLogger hooks registered
+2026-12-24 11:34:41 [INFO] [mutation-logger] loaded OK
+2026-12-24 11:34:41 [INFO] [bootstrap] transformers registered: {io.github.some_example_name.old.systems.genomics.MutateManager=1, io.github.some_example_name.old.systems.genomics.CellSystem=1}
+2026-12-24 11:34:41 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.MutateManager with 1 transformer(s), applied=1
+2026-12-24 11:34:41 [INFO] [dry-run] loaded io.github.some_example_name.old.systems.genomics.MutateManager transformsApplied=1
+2026-12-24 11:34:41 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.CellSystem with 1 transformer(s), applied=1
+2026-12-24 11:34:41 [INFO] [dry-run] loaded io.github.some_example_name.old.systems.genomics.CellSystem transformsApplied=1
+2026-12-24 11:34:41 [INFO] [dry-run] OK mods=2 targets=2 transformsApplied=2
+2026-12-24 11:36:43 [INFO] [bootstrap] Genomeia mod loader starting
+2026-12-24 11:36:43 [INFO] [bootstrap] gameDir=C:\Users\abdul\Downloads\genomeia-windows
+2026-12-24 11:36:43 [INFO] [bootstrap] modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 11:36:43 [INFO] [bootstrap] gameJar=Genomeia-0.2.4.jar
+2026-12-24 11:36:43 [INFO] [bootstrap] found 2 mod(s)
+2026-12-24 11:36:43 [INFO] [hello-mod] loading mod 'Hello Mod' v1.0.0 entrypoint=example.hellomod.HelloMod
+2026-12-24 11:36:43 [INFO] [hello-mod] Hello from HelloMod! gameDir=C:\Users\abdul\Downloads\genomeia-windows modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 11:36:43 [INFO] [hello-mod] wrote C:\Users\abdul\genomeia-modloader\mods\data\hello-mod\hello.txt
+2026-12-24 11:36:43 [INFO] [hello-mod] loaded OK
+2026-12-24 11:36:43 [INFO] [mutation-logger] loading mod 'Mutation Logger' v1.0.0 entrypoint=example.mutationlogger.MutationLoggerMod
+2026-12-24 11:36:43 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 11:36:43 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.mutationlogger.MutationLoggerHooks.onMutateCell()V
+2026-12-24 11:36:43 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.CellSystem
+2026-12-24 11:36:43 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.CellSystem.genomicTransformations(II)V -> example.mutationlogger.MutationLoggerHooks.onGenomicTransformations()V
+2026-12-24 11:36:43 [INFO] [mutation-logger] MutationLogger hooks registered
+2026-12-24 11:36:43 [INFO] [mutation-logger] loaded OK
+2026-12-24 11:36:43 [INFO] [bootstrap] transformers registered: {io.github.some_example_name.old.systems.genomics.MutateManager=1, io.github.some_example_name.old.systems.genomics.CellSystem=1, io.github.some_example_name.old.game.MyGame=1}
+2026-12-24 11:36:43 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.MutateManager with 1 transformer(s), applied=1
+2026-12-24 11:36:43 [INFO] [dry-run] loaded io.github.some_example_name.old.systems.genomics.MutateManager transformsApplied=1
+2026-12-24 11:36:43 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.CellSystem with 1 transformer(s), applied=1
+2026-12-24 11:36:43 [INFO] [dry-run] loaded io.github.some_example_name.old.systems.genomics.CellSystem transformsApplied=1
+2026-12-24 11:36:43 [INFO] [classloader] loaded io.github.some_example_name.old.game.MyGame with 1 transformer(s), applied=1
+2026-12-24 11:36:43 [INFO] [dry-run] loaded io.github.some_example_name.old.game.MyGame transformsApplied=1
+2026-12-24 11:36:43 [INFO] [dry-run] OK mods=2 targets=3 transformsApplied=3
+2026-12-24 11:36:46 [INFO] [bootstrap] Genomeia mod loader starting
+2026-12-24 11:36:46 [INFO] [bootstrap] gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test
+2026-12-24 11:36:46 [INFO] [bootstrap] modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 11:36:46 [INFO] [bootstrap] gameJar=Genomeia-0.2.4.jar
+2026-12-24 11:36:46 [INFO] [bootstrap] found 2 mod(s)
+2026-12-24 11:36:46 [INFO] [hello-mod] loading mod 'Hello Mod' v1.0.0 entrypoint=example.hellomod.HelloMod
+2026-12-24 11:36:46 [INFO] [hello-mod] Hello from HelloMod! gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 11:36:46 [INFO] [hello-mod] wrote C:\Users\abdul\genomeia-modloader\mods\data\hello-mod\hello.txt
+2026-12-24 11:36:46 [INFO] [hello-mod] loaded OK
+2026-12-24 11:36:46 [INFO] [mutation-logger] loading mod 'Mutation Logger' v1.0.0 entrypoint=example.mutationlogger.MutationLoggerMod
+2026-12-24 11:36:46 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 11:36:46 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.mutationlogger.MutationLoggerHooks.onMutateCell()V
+2026-12-24 11:36:46 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.CellSystem
+2026-12-24 11:36:46 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.CellSystem.genomicTransformations(II)V -> example.mutationlogger.MutationLoggerHooks.onGenomicTransformations()V
+2026-12-24 11:36:46 [INFO] [mutation-logger] MutationLogger hooks registered
+2026-12-24 11:36:46 [INFO] [mutation-logger] loaded OK
+2026-12-24 11:36:46 [INFO] [bootstrap] transformers registered: {io.github.some_example_name.old.systems.genomics.MutateManager=1, io.github.some_example_name.old.systems.genomics.CellSystem=1, io.github.some_example_name.old.game.MyGame=1}
+2026-12-24 11:36:46 [INFO] [bootstrap] launching game main class io.github.some_example_name.lwjgl3.Lwjgl3Launcher through mod classloader
+2026-12-24 11:36:47 [INFO] [classloader] loaded io.github.some_example_name.old.game.MyGame with 1 transformer(s), applied=1
+2026-12-24 11:36:47 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.MutateManager with 1 transformer(s), applied=1
+2026-12-24 11:36:47 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.CellSystem with 1 transformer(s), applied=1
+2026-12-24 11:40:47 [INFO] [bootstrap] Genomeia mod loader starting
+2026-12-24 11:40:47 [INFO] [bootstrap] gameDir=C:\Users\abdul\Downloads\genomeia-windows
+2026-12-24 11:40:47 [INFO] [bootstrap] modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 11:40:47 [INFO] [bootstrap] gameJar=Genomeia-0.2.4.jar
+2026-12-24 11:40:47 [INFO] [bootstrap] found 2 mod(s)
+2026-12-24 11:40:47 [INFO] [hello-mod] loading mod 'Hello Mod' v1.0.0 entrypoint=example.hellomod.HelloMod
+2026-12-24 11:40:47 [INFO] [hello-mod] Hello from HelloMod! gameDir=C:\Users\abdul\Downloads\genomeia-windows modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 11:40:47 [INFO] [hello-mod] wrote C:\Users\abdul\genomeia-modloader\mods\data\hello-mod\hello.txt
+2026-12-24 11:40:47 [INFO] [hello-mod] loaded OK
+2026-12-24 11:40:47 [INFO] [mutation-logger] loading mod 'Mutation Logger' v1.0.0 entrypoint=example.mutationlogger.MutationLoggerMod
+2026-12-24 11:40:47 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 11:40:47 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.mutationlogger.MutationLoggerHooks.onMutateCell()V
+2026-12-24 11:40:47 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.CellSystem
+2026-12-24 11:40:47 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.CellSystem.genomicTransformations(II)V -> example.mutationlogger.MutationLoggerHooks.onGenomicTransformations()V
+2026-12-24 11:40:47 [INFO] [mutation-logger] MutationLogger hooks registered
+2026-12-24 11:40:47 [INFO] [mutation-logger] loaded OK
+2026-12-24 11:40:47 [INFO] [bootstrap] transformers registered: {io.github.some_example_name.old.systems.genomics.MutateManager=1, io.github.some_example_name.old.systems.genomics.CellSystem=1, io.github.some_example_name.old.game.MyGame=1}
+2026-12-24 11:40:47 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.MutateManager with 1 transformer(s), applied=1
+2026-12-24 11:40:47 [INFO] [dry-run] loaded io.github.some_example_name.old.systems.genomics.MutateManager transformsApplied=1
+2026-12-24 11:40:47 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.CellSystem with 1 transformer(s), applied=1
+2026-12-24 11:40:47 [INFO] [dry-run] loaded io.github.some_example_name.old.systems.genomics.CellSystem transformsApplied=1
+2026-12-24 11:40:47 [INFO] [classloader] loaded io.github.some_example_name.old.game.MyGame with 1 transformer(s), applied=1
+2026-12-24 11:40:47 [INFO] [dry-run] loaded io.github.some_example_name.old.game.MyGame transformsApplied=1
+2026-12-24 11:40:47 [INFO] [dry-run] OK mods=2 targets=3 transformsApplied=3
+2026-12-24 11:41:14 [INFO] [bootstrap] Genomeia mod loader starting
+2026-12-24 11:41:14 [INFO] [bootstrap] gameDir=C:\Users\abdul\Downloads\genomeia-windows
+2026-12-24 11:41:14 [INFO] [bootstrap] modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 11:41:14 [INFO] [bootstrap] gameJar=Genomeia-0.2.4.jar
+2026-12-24 11:41:14 [INFO] [bootstrap] found 2 mod(s)
+2026-12-24 11:41:14 [INFO] [hello-mod] loading mod 'Hello Mod' v1.0.0 entrypoint=example.hellomod.HelloMod
+2026-12-24 11:41:14 [INFO] [hello-mod] Hello from HelloMod! gameDir=C:\Users\abdul\Downloads\genomeia-windows modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 11:41:14 [INFO] [hello-mod] wrote C:\Users\abdul\genomeia-modloader\mods\data\hello-mod\hello.txt
+2026-12-24 11:41:14 [INFO] [hello-mod] loaded OK
+2026-12-24 11:41:14 [INFO] [mutation-logger] loading mod 'Mutation Logger' v1.0.0 entrypoint=example.mutationlogger.MutationLoggerMod
+2026-12-24 11:41:14 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 11:41:14 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.mutationlogger.MutationLoggerHooks.onMutateCell()V
+2026-12-24 11:41:14 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.CellSystem
+2026-12-24 11:41:14 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.CellSystem.genomicTransformations(II)V -> example.mutationlogger.MutationLoggerHooks.onGenomicTransformations()V
+2026-12-24 11:41:14 [INFO] [mutation-logger] MutationLogger hooks registered
+2026-12-24 11:41:14 [INFO] [mutation-logger] loaded OK
+2026-12-24 11:41:14 [INFO] [bootstrap] transformers registered: {io.github.some_example_name.old.systems.genomics.MutateManager=1, io.github.some_example_name.old.systems.genomics.CellSystem=1, io.github.some_example_name.old.game.MyGame=1}
+2026-12-24 11:41:14 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.MutateManager with 1 transformer(s), applied=1
+2026-12-24 11:41:14 [INFO] [dry-run] loaded io.github.some_example_name.old.systems.genomics.MutateManager transformsApplied=1
+2026-12-24 11:41:14 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.CellSystem with 1 transformer(s), applied=1
+2026-12-24 11:41:14 [INFO] [dry-run] loaded io.github.some_example_name.old.systems.genomics.CellSystem transformsApplied=1
+2026-12-24 11:41:14 [INFO] [classloader] loaded io.github.some_example_name.old.game.MyGame with 1 transformer(s), applied=1
+2026-12-24 11:41:14 [INFO] [dry-run] loaded io.github.some_example_name.old.game.MyGame transformsApplied=1
+2026-12-24 11:41:14 [INFO] [dry-run] OK mods=2 targets=3 transformsApplied=3
+2026-12-24 11:41:17 [INFO] [bootstrap] Genomeia mod loader starting
+2026-12-24 11:41:17 [INFO] [bootstrap] gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test
+2026-12-24 11:41:17 [INFO] [bootstrap] modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 11:41:17 [INFO] [bootstrap] gameJar=Genomeia-0.2.4.jar
+2026-12-24 11:41:17 [INFO] [bootstrap] found 2 mod(s)
+2026-12-24 11:41:17 [INFO] [hello-mod] loading mod 'Hello Mod' v1.0.0 entrypoint=example.hellomod.HelloMod
+2026-12-24 11:41:17 [INFO] [hello-mod] Hello from HelloMod! gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 11:41:17 [INFO] [hello-mod] wrote C:\Users\abdul\genomeia-modloader\mods\data\hello-mod\hello.txt
+2026-12-24 11:41:17 [INFO] [hello-mod] loaded OK
+2026-12-24 11:41:17 [INFO] [mutation-logger] loading mod 'Mutation Logger' v1.0.0 entrypoint=example.mutationlogger.MutationLoggerMod
+2026-12-24 11:41:17 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 11:41:17 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.mutationlogger.MutationLoggerHooks.onMutateCell()V
+2026-12-24 11:41:17 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.CellSystem
+2026-12-24 11:41:17 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.CellSystem.genomicTransformations(II)V -> example.mutationlogger.MutationLoggerHooks.onGenomicTransformations()V
+2026-12-24 11:41:17 [INFO] [mutation-logger] MutationLogger hooks registered
+2026-12-24 11:41:17 [INFO] [mutation-logger] loaded OK
+2026-12-24 11:41:17 [INFO] [bootstrap] transformers registered: {io.github.some_example_name.old.systems.genomics.MutateManager=1, io.github.some_example_name.old.systems.genomics.CellSystem=1, io.github.some_example_name.old.game.MyGame=1}
+2026-12-24 11:41:17 [INFO] [bootstrap] launching game main class io.github.some_example_name.lwjgl3.Lwjgl3Launcher through mod classloader
+2026-12-24 11:41:17 [INFO] [classloader] loaded io.github.some_example_name.old.game.MyGame with 1 transformer(s), applied=1
+2026-12-24 11:41:18 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.MutateManager with 1 transformer(s), applied=1
+2026-12-24 11:41:18 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.CellSystem with 1 transformer(s), applied=1
+2026-12-24 11:41:47 [INFO] [bootstrap] Genomeia mod loader starting
+2026-12-24 11:41:47 [INFO] [bootstrap] gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test
+2026-12-24 11:41:47 [INFO] [bootstrap] modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 11:41:47 [INFO] [bootstrap] gameJar=Genomeia-0.2.4.jar
+2026-12-24 11:41:47 [INFO] [bootstrap] found 2 mod(s)
+2026-12-24 11:41:47 [INFO] [hello-mod] loading mod 'Hello Mod' v1.0.0 entrypoint=example.hellomod.HelloMod
+2026-12-24 11:41:47 [INFO] [hello-mod] Hello from HelloMod! gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 11:41:47 [INFO] [hello-mod] wrote C:\Users\abdul\genomeia-modloader\mods\data\hello-mod\hello.txt
+2026-12-24 11:41:47 [INFO] [hello-mod] loaded OK
+2026-12-24 11:41:47 [INFO] [mutation-logger] loading mod 'Mutation Logger' v1.0.0 entrypoint=example.mutationlogger.MutationLoggerMod
+2026-12-24 11:41:47 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 11:41:47 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.mutationlogger.MutationLoggerHooks.onMutateCell()V
+2026-12-24 11:41:47 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.CellSystem
+2026-12-24 11:41:47 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.CellSystem.genomicTransformations(II)V -> example.mutationlogger.MutationLoggerHooks.onGenomicTransformations()V
+2026-12-24 11:41:47 [INFO] [mutation-logger] MutationLogger hooks registered
+2026-12-24 11:41:47 [INFO] [mutation-logger] loaded OK
+2026-12-24 11:41:47 [INFO] [bootstrap] transformers registered: {io.github.some_example_name.old.systems.genomics.MutateManager=1, io.github.some_example_name.old.systems.genomics.CellSystem=1, io.github.some_example_name.old.game.MyGame=1}
+2026-12-24 11:41:47 [INFO] [bootstrap] launching game main class io.github.some_example_name.lwjgl3.Lwjgl3Launcher through mod classloader
+2026-12-24 11:41:47 [INFO] [classloader] loaded io.github.some_example_name.old.game.MyGame with 1 transformer(s), applied=1
+2026-12-24 11:41:48 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.MutateManager with 1 transformer(s), applied=1
+2026-12-24 11:41:48 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.CellSystem with 1 transformer(s), applied=1
+2026-12-24 11:42:24 [INFO] [bootstrap] Genomeia mod loader starting
+2026-12-24 11:42:24 [INFO] [bootstrap] gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test
+2026-12-24 11:42:24 [INFO] [bootstrap] modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 11:42:24 [INFO] [bootstrap] gameJar=Genomeia-0.2.4.jar
+2026-12-24 11:42:24 [INFO] [bootstrap] found 2 mod(s)
+2026-12-24 11:42:24 [INFO] [hello-mod] loading mod 'Hello Mod' v1.0.0 entrypoint=example.hellomod.HelloMod
+2026-12-24 11:42:24 [INFO] [hello-mod] Hello from HelloMod! gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 11:42:24 [INFO] [hello-mod] wrote C:\Users\abdul\genomeia-modloader\mods\data\hello-mod\hello.txt
+2026-12-24 11:42:24 [INFO] [hello-mod] loaded OK
+2026-12-24 11:42:24 [INFO] [mutation-logger] loading mod 'Mutation Logger' v1.0.0 entrypoint=example.mutationlogger.MutationLoggerMod
+2026-12-24 11:42:24 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 11:42:24 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.mutationlogger.MutationLoggerHooks.onMutateCell()V
+2026-12-24 11:42:24 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.CellSystem
+2026-12-24 11:42:24 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.CellSystem.genomicTransformations(II)V -> example.mutationlogger.MutationLoggerHooks.onGenomicTransformations()V
+2026-12-24 11:42:24 [INFO] [mutation-logger] MutationLogger hooks registered
+2026-12-24 11:42:24 [INFO] [mutation-logger] loaded OK
+2026-12-24 11:42:24 [INFO] [bootstrap] transformers registered: {io.github.some_example_name.old.systems.genomics.MutateManager=1, io.github.some_example_name.old.systems.genomics.CellSystem=1, io.github.some_example_name.old.game.MyGame=1}
+2026-12-24 11:42:24 [INFO] [bootstrap] launching game main class io.github.some_example_name.lwjgl3.Lwjgl3Launcher through mod classloader
+2026-12-24 11:42:24 [INFO] [classloader] loaded io.github.some_example_name.old.game.MyGame with 1 transformer(s), applied=1
+2026-12-24 11:42:25 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.MutateManager with 1 transformer(s), applied=1
+2026-12-24 11:42:25 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.CellSystem with 1 transformer(s), applied=1
+2026-12-24 11:42:49 [INFO] [bootstrap] Genomeia mod loader starting
+2026-12-24 11:42:49 [INFO] [bootstrap] gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test
+2026-12-24 11:42:49 [INFO] [bootstrap] modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 11:42:49 [INFO] [bootstrap] gameJar=Genomeia-0.2.4.jar
+2026-12-24 11:42:49 [INFO] [bootstrap] found 2 mod(s)
+2026-12-24 11:42:49 [INFO] [hello-mod] loading mod 'Hello Mod' v1.0.0 entrypoint=example.hellomod.HelloMod
+2026-12-24 11:42:49 [INFO] [hello-mod] Hello from HelloMod! gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 11:42:49 [INFO] [hello-mod] wrote C:\Users\abdul\genomeia-modloader\mods\data\hello-mod\hello.txt
+2026-12-24 11:42:49 [INFO] [hello-mod] loaded OK
+2026-12-24 11:42:49 [INFO] [mutation-logger] loading mod 'Mutation Logger' v1.0.0 entrypoint=example.mutationlogger.MutationLoggerMod
+2026-12-24 11:42:49 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 11:42:49 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.mutationlogger.MutationLoggerHooks.onMutateCell()V
+2026-12-24 11:42:49 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.CellSystem
+2026-12-24 11:42:49 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.CellSystem.genomicTransformations(II)V -> example.mutationlogger.MutationLoggerHooks.onGenomicTransformations()V
+2026-12-24 11:42:49 [INFO] [mutation-logger] MutationLogger hooks registered
+2026-12-24 11:42:49 [INFO] [mutation-logger] loaded OK
+2026-12-24 11:42:49 [INFO] [bootstrap] transformers registered: {io.github.some_example_name.old.systems.genomics.MutateManager=1, io.github.some_example_name.old.systems.genomics.CellSystem=1, io.github.some_example_name.old.game.MyGame=1}
+2026-12-24 11:42:49 [INFO] [bootstrap] launching game main class io.github.some_example_name.lwjgl3.Lwjgl3Launcher through mod classloader
+2026-12-24 11:42:49 [INFO] [classloader] loaded io.github.some_example_name.old.game.MyGame with 1 transformer(s), applied=1
+2026-12-24 11:42:50 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.MutateManager with 1 transformer(s), applied=1
+2026-12-24 11:42:50 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.CellSystem with 1 transformer(s), applied=1
+2026-12-24 11:48:00 [INFO] [bootstrap] Genomeia mod loader starting
+2026-12-24 11:48:00 [INFO] [bootstrap] gameDir=C:\Users\abdul\Downloads\genomeia-windows
+2026-12-24 11:48:00 [INFO] [bootstrap] modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 11:48:00 [INFO] [bootstrap] gameJar=Genomeia-0.2.4.jar
+2026-12-24 11:48:00 [INFO] [bootstrap] found 3 mod(s)
+2026-12-24 11:48:00 [INFO] [hello-mod] loading mod 'Hello Mod' v1.0.0 entrypoint=example.hellomod.HelloMod
+2026-12-24 11:48:00 [INFO] [hello-mod] Hello from HelloMod! gameDir=C:\Users\abdul\Downloads\genomeia-windows modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 11:48:00 [INFO] [hello-mod] wrote C:\Users\abdul\genomeia-modloader\mods\data\hello-mod\hello.txt
+2026-12-24 11:48:00 [INFO] [hello-mod] loaded OK
+2026-12-24 11:48:00 [INFO] [mutation-logger] loading mod 'Mutation Logger' v1.0.0 entrypoint=example.mutationlogger.MutationLoggerMod
+2026-12-24 11:48:00 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 11:48:00 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.mutationlogger.MutationLoggerHooks.onMutateCell()V
+2026-12-24 11:48:00 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.CellSystem
+2026-12-24 11:48:00 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.CellSystem.genomicTransformations(II)V -> example.mutationlogger.MutationLoggerHooks.onGenomicTransformations()V
+2026-12-24 11:48:00 [INFO] [mutation-logger] MutationLogger hooks registered
+2026-12-24 11:48:00 [INFO] [mutation-logger] loaded OK
+2026-12-24 11:48:00 [INFO] [random-mutation] loading mod 'Random Mutation' v1.0.0 entrypoint=example.randommutation.RandomMutationMod
+2026-12-24 11:48:00 [INFO] [random-mutation] setting boolean 'enabled' default=true
+2026-12-24 11:48:00 [INFO] [random-mutation] setting slider 'chance' [0.0..100.0] default=10.0%
+2026-12-24 11:48:00 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 11:48:00 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.randommutation.RandomMutationHooks.onMutateCell(Ljava/lang/Object;II)V
+2026-12-24 11:48:00 [INFO] [random-mutation] Random Mutation loaded (chance=10.0%)
+2026-12-24 11:48:00 [INFO] [random-mutation] loaded OK
+2026-12-24 11:48:00 [INFO] [bootstrap] transformers registered: {io.github.some_example_name.old.systems.genomics.MutateManager=2, io.github.some_example_name.old.systems.genomics.CellSystem=1, io.github.some_example_name.old.game.MyGame=1}
+2026-12-24 11:48:00 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.MutateManager with 2 transformer(s), applied=2
+2026-12-24 11:48:00 [INFO] [dry-run] loaded io.github.some_example_name.old.systems.genomics.MutateManager transformsApplied=2
+2026-12-24 11:48:00 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.CellSystem with 1 transformer(s), applied=1
+2026-12-24 11:48:00 [INFO] [dry-run] loaded io.github.some_example_name.old.systems.genomics.CellSystem transformsApplied=1
+2026-12-24 11:48:00 [INFO] [classloader] loaded io.github.some_example_name.old.game.MyGame with 1 transformer(s), applied=1
+2026-12-24 11:48:00 [INFO] [dry-run] loaded io.github.some_example_name.old.game.MyGame transformsApplied=1
+2026-12-24 11:48:00 [INFO] [dry-run] OK mods=3 targets=3 transformsApplied=4
+2026-12-24 11:48:04 [INFO] [bootstrap] Genomeia mod loader starting
+2026-12-24 11:48:04 [INFO] [bootstrap] gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test
+2026-12-24 11:48:04 [INFO] [bootstrap] modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 11:48:04 [INFO] [bootstrap] gameJar=Genomeia-0.2.4.jar
+2026-12-24 11:48:04 [INFO] [bootstrap] found 3 mod(s)
+2026-12-24 11:48:04 [INFO] [hello-mod] loading mod 'Hello Mod' v1.0.0 entrypoint=example.hellomod.HelloMod
+2026-12-24 11:48:04 [INFO] [hello-mod] Hello from HelloMod! gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 11:48:04 [INFO] [hello-mod] wrote C:\Users\abdul\genomeia-modloader\mods\data\hello-mod\hello.txt
+2026-12-24 11:48:04 [INFO] [hello-mod] loaded OK
+2026-12-24 11:48:04 [INFO] [mutation-logger] loading mod 'Mutation Logger' v1.0.0 entrypoint=example.mutationlogger.MutationLoggerMod
+2026-12-24 11:48:04 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 11:48:04 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.mutationlogger.MutationLoggerHooks.onMutateCell()V
+2026-12-24 11:48:04 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.CellSystem
+2026-12-24 11:48:04 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.CellSystem.genomicTransformations(II)V -> example.mutationlogger.MutationLoggerHooks.onGenomicTransformations()V
+2026-12-24 11:48:04 [INFO] [mutation-logger] MutationLogger hooks registered
+2026-12-24 11:48:04 [INFO] [mutation-logger] loaded OK
+2026-12-24 11:48:04 [INFO] [random-mutation] loading mod 'Random Mutation' v1.0.0 entrypoint=example.randommutation.RandomMutationMod
+2026-12-24 11:48:04 [INFO] [random-mutation] setting boolean 'enabled' default=true
+2026-12-24 11:48:04 [INFO] [random-mutation] setting slider 'chance' [0.0..100.0] default=10.0%
+2026-12-24 11:48:04 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 11:48:04 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.randommutation.RandomMutationHooks.onMutateCell(Ljava/lang/Object;II)V
+2026-12-24 11:48:04 [INFO] [random-mutation] Random Mutation loaded (chance=10.0%)
+2026-12-24 11:48:04 [INFO] [random-mutation] loaded OK
+2026-12-24 11:48:04 [INFO] [bootstrap] restored 1 persisted setting value(s)
+2026-12-24 11:48:04 [INFO] [bootstrap] transformers registered: {io.github.some_example_name.old.systems.genomics.MutateManager=2, io.github.some_example_name.old.systems.genomics.CellSystem=1, io.github.some_example_name.old.game.MyGame=1}
+2026-12-24 11:48:04 [INFO] [bootstrap] launching game main class io.github.some_example_name.lwjgl3.Lwjgl3Launcher through mod classloader
+2026-12-24 11:48:04 [INFO] [classloader] loaded io.github.some_example_name.old.game.MyGame with 1 transformer(s), applied=1
+2026-12-24 11:48:05 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.MutateManager with 2 transformer(s), applied=2
+2026-12-24 11:48:05 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.CellSystem with 1 transformer(s), applied=1
+2026-12-24 11:48:59 [INFO] [bootstrap] Genomeia mod loader starting
+2026-12-24 11:48:59 [INFO] [bootstrap] gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test
+2026-12-24 11:48:59 [INFO] [bootstrap] modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 11:48:59 [INFO] [bootstrap] gameJar=Genomeia-0.2.4.jar
+2026-12-24 11:48:59 [INFO] [bootstrap] found 3 mod(s)
+2026-12-24 11:48:59 [INFO] [hello-mod] loading mod 'Hello Mod' v1.0.0 entrypoint=example.hellomod.HelloMod
+2026-12-24 11:48:59 [INFO] [hello-mod] Hello from HelloMod! gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 11:48:59 [INFO] [hello-mod] wrote C:\Users\abdul\genomeia-modloader\mods\data\hello-mod\hello.txt
+2026-12-24 11:48:59 [INFO] [hello-mod] loaded OK
+2026-12-24 11:48:59 [INFO] [mutation-logger] loading mod 'Mutation Logger' v1.0.0 entrypoint=example.mutationlogger.MutationLoggerMod
+2026-12-24 11:48:59 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 11:48:59 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.mutationlogger.MutationLoggerHooks.onMutateCell()V
+2026-12-24 11:48:59 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.CellSystem
+2026-12-24 11:48:59 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.CellSystem.genomicTransformations(II)V -> example.mutationlogger.MutationLoggerHooks.onGenomicTransformations()V
+2026-12-24 11:48:59 [INFO] [mutation-logger] MutationLogger hooks registered
+2026-12-24 11:48:59 [INFO] [mutation-logger] loaded OK
+2026-12-24 11:48:59 [INFO] [random-mutation] loading mod 'Random Mutation' v1.0.0 entrypoint=example.randommutation.RandomMutationMod
+2026-12-24 11:48:59 [INFO] [random-mutation] setting boolean 'enabled' default=true
+2026-12-24 11:48:59 [INFO] [random-mutation] setting slider 'chance' [0.0..100.0] default=10.0%
+2026-12-24 11:48:59 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 11:48:59 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.randommutation.RandomMutationHooks.onMutateCell(Ljava/lang/Object;II)V
+2026-12-24 11:48:59 [INFO] [random-mutation] Random Mutation loaded (chance=10.0%)
+2026-12-24 11:48:59 [INFO] [random-mutation] loaded OK
+2026-12-24 11:48:59 [INFO] [bootstrap] restored 1 persisted setting value(s)
+2026-12-24 11:48:59 [INFO] [bootstrap] transformers registered: {io.github.some_example_name.old.systems.genomics.MutateManager=2, io.github.some_example_name.old.systems.genomics.CellSystem=1, io.github.some_example_name.old.game.MyGame=1}
+2026-12-24 11:48:59 [INFO] [bootstrap] launching game main class io.github.some_example_name.lwjgl3.Lwjgl3Launcher through mod classloader
+2026-12-24 11:48:59 [INFO] [classloader] loaded io.github.some_example_name.old.game.MyGame with 1 transformer(s), applied=1
+2026-12-24 11:49:00 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.MutateManager with 2 transformer(s), applied=2
+2026-12-24 11:49:00 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.CellSystem with 1 transformer(s), applied=1
+2026-12-24 11:49:22 [INFO] [bootstrap] Genomeia mod loader starting
+2026-12-24 11:49:22 [INFO] [bootstrap] gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test
+2026-12-24 11:49:22 [INFO] [bootstrap] modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 11:49:22 [INFO] [bootstrap] gameJar=Genomeia-0.2.4.jar
+2026-12-24 11:49:22 [INFO] [bootstrap] found 3 mod(s)
+2026-12-24 11:49:22 [INFO] [hello-mod] loading mod 'Hello Mod' v1.0.0 entrypoint=example.hellomod.HelloMod
+2026-12-24 11:49:22 [INFO] [hello-mod] Hello from HelloMod! gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 11:49:22 [INFO] [hello-mod] wrote C:\Users\abdul\genomeia-modloader\mods\data\hello-mod\hello.txt
+2026-12-24 11:49:22 [INFO] [hello-mod] loaded OK
+2026-12-24 11:49:22 [INFO] [mutation-logger] loading mod 'Mutation Logger' v1.0.0 entrypoint=example.mutationlogger.MutationLoggerMod
+2026-12-24 11:49:22 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 11:49:22 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.mutationlogger.MutationLoggerHooks.onMutateCell()V
+2026-12-24 11:49:22 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.CellSystem
+2026-12-24 11:49:22 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.CellSystem.genomicTransformations(II)V -> example.mutationlogger.MutationLoggerHooks.onGenomicTransformations()V
+2026-12-24 11:49:22 [INFO] [mutation-logger] MutationLogger hooks registered
+2026-12-24 11:49:22 [INFO] [mutation-logger] loaded OK
+2026-12-24 11:49:22 [INFO] [random-mutation] loading mod 'Random Mutation' v1.0.0 entrypoint=example.randommutation.RandomMutationMod
+2026-12-24 11:49:22 [INFO] [random-mutation] setting boolean 'enabled' default=true
+2026-12-24 11:49:22 [INFO] [random-mutation] setting slider 'chance' [0.0..100.0] default=10.0%
+2026-12-24 11:49:22 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 11:49:22 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.randommutation.RandomMutationHooks.onMutateCell(Ljava/lang/Object;II)V
+2026-12-24 11:49:22 [INFO] [random-mutation] Random Mutation loaded (chance=10.0%)
+2026-12-24 11:49:22 [INFO] [random-mutation] loaded OK
+2026-12-24 11:49:22 [INFO] [bootstrap] restored 2 persisted setting value(s)
+2026-12-24 11:49:22 [INFO] [bootstrap] transformers registered: {io.github.some_example_name.old.systems.genomics.MutateManager=2, io.github.some_example_name.old.systems.genomics.CellSystem=1, io.github.some_example_name.old.game.MyGame=1}
+2026-12-24 11:49:22 [INFO] [bootstrap] launching game main class io.github.some_example_name.lwjgl3.Lwjgl3Launcher through mod classloader
+2026-12-24 11:49:23 [INFO] [classloader] loaded io.github.some_example_name.old.game.MyGame with 1 transformer(s), applied=1
+2026-12-24 11:49:23 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.MutateManager with 2 transformer(s), applied=2
+2026-12-24 11:49:23 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.CellSystem with 1 transformer(s), applied=1
+2026-12-24 11:54:09 [INFO] [bootstrap] Genomeia mod loader starting
+2026-12-24 11:54:09 [INFO] [bootstrap] gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test
+2026-12-24 11:54:09 [INFO] [bootstrap] modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 11:54:09 [INFO] [bootstrap] gameJar=Genomeia-0.2.4.jar
+2026-12-24 11:54:09 [INFO] [bootstrap] found 3 mod(s)
+2026-12-24 11:54:09 [INFO] [hello-mod] loading mod 'Hello Mod' v1.0.0 entrypoint=example.hellomod.HelloMod
+2026-12-24 11:54:09 [INFO] [hello-mod] Hello from HelloMod! gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 11:54:09 [INFO] [hello-mod] wrote C:\Users\abdul\genomeia-modloader\mods\data\hello-mod\hello.txt
+2026-12-24 11:54:09 [INFO] [hello-mod] loaded OK
+2026-12-24 11:54:09 [INFO] [mutation-logger] loading mod 'Mutation Logger' v1.0.0 entrypoint=example.mutationlogger.MutationLoggerMod
+2026-12-24 11:54:10 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 11:54:10 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.mutationlogger.MutationLoggerHooks.onMutateCell()V
+2026-12-24 11:54:10 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.CellSystem
+2026-12-24 11:54:10 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.CellSystem.genomicTransformations(II)V -> example.mutationlogger.MutationLoggerHooks.onGenomicTransformations()V
+2026-12-24 11:54:10 [INFO] [mutation-logger] MutationLogger hooks registered
+2026-12-24 11:54:10 [INFO] [mutation-logger] loaded OK
+2026-12-24 11:54:10 [INFO] [random-mutation] loading mod 'Random Mutation' v1.0.0 entrypoint=example.randommutation.RandomMutationMod
+2026-12-24 11:54:10 [INFO] [random-mutation] setting boolean 'enabled' default=true
+2026-12-24 11:54:10 [INFO] [random-mutation] setting slider 'chance' [0.0..100.0] default=10.0%
+2026-12-24 11:54:10 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 11:54:10 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.randommutation.RandomMutationHooks.onMutateCell(Ljava/lang/Object;II)V
+2026-12-24 11:54:10 [INFO] [random-mutation] Random Mutation loaded (chance=10.0%)
+2026-12-24 11:54:10 [INFO] [random-mutation] loaded OK
+2026-12-24 11:54:10 [INFO] [bootstrap] transformers registered: {io.github.some_example_name.old.systems.genomics.MutateManager=2, io.github.some_example_name.old.systems.genomics.CellSystem=1, io.github.some_example_name.old.game.MyGame=1}
+2026-12-24 11:54:10 [INFO] [bootstrap] launching game main class io.github.some_example_name.lwjgl3.Lwjgl3Launcher through mod classloader
+2026-12-24 11:54:10 [INFO] [classloader] loaded io.github.some_example_name.old.game.MyGame with 1 transformer(s), applied=1
+2026-12-24 11:54:11 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.MutateManager with 2 transformer(s), applied=2
+2026-12-24 11:54:11 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.CellSystem with 1 transformer(s), applied=1
+2026-12-24 11:57:13 [INFO] [bootstrap] Genomeia mod loader starting
+2026-12-24 11:57:13 [INFO] [bootstrap] gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test
+2026-12-24 11:57:13 [INFO] [bootstrap] modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 11:57:13 [INFO] [bootstrap] gameJar=Genomeia-0.2.4.jar
+2026-12-24 11:57:13 [INFO] [bootstrap] found 3 mod(s)
+2026-12-24 11:57:13 [INFO] [hello-mod] loading mod 'Hello Mod' v1.0.0 entrypoint=example.hellomod.HelloMod
+2026-12-24 11:57:13 [INFO] [hello-mod] Hello from HelloMod! gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 11:57:13 [INFO] [hello-mod] wrote C:\Users\abdul\genomeia-modloader\mods\data\hello-mod\hello.txt
+2026-12-24 11:57:13 [INFO] [hello-mod] loaded OK
+2026-12-24 11:57:13 [INFO] [mutation-logger] loading mod 'Mutation Logger' v1.0.0 entrypoint=example.mutationlogger.MutationLoggerMod
+2026-12-24 11:57:13 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 11:57:13 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.mutationlogger.MutationLoggerHooks.onMutateCell()V
+2026-12-24 11:57:13 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.CellSystem
+2026-12-24 11:57:13 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.CellSystem.genomicTransformations(II)V -> example.mutationlogger.MutationLoggerHooks.onGenomicTransformations()V
+2026-12-24 11:57:13 [INFO] [mutation-logger] MutationLogger hooks registered
+2026-12-24 11:57:13 [INFO] [mutation-logger] loaded OK
+2026-12-24 11:57:13 [INFO] [random-mutation] loading mod 'Random Mutation' v1.0.0 entrypoint=example.randommutation.RandomMutationMod
+2026-12-24 11:57:13 [INFO] [random-mutation] setting boolean 'enabled' default=true
+2026-12-24 11:57:13 [INFO] [random-mutation] setting slider 'chance' [0.0..100.0] default=10.0%
+2026-12-24 11:57:13 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 11:57:13 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.randommutation.RandomMutationHooks.onMutateCell(Ljava/lang/Object;II)V
+2026-12-24 11:57:13 [INFO] [random-mutation] Random Mutation loaded (chance=10.0%)
+2026-12-24 11:57:13 [INFO] [random-mutation] loaded OK
+2026-12-24 11:57:13 [INFO] [bootstrap] restored 2 persisted setting value(s)
+2026-12-24 11:57:13 [INFO] [bootstrap] transformers registered: {io.github.some_example_name.old.systems.genomics.MutateManager=2, io.github.some_example_name.old.systems.genomics.CellSystem=1, io.github.some_example_name.old.game.MyGame=1}
+2026-12-24 11:57:13 [INFO] [bootstrap] launching game main class io.github.some_example_name.lwjgl3.Lwjgl3Launcher through mod classloader
+2026-12-24 11:57:14 [INFO] [classloader] loaded io.github.some_example_name.old.game.MyGame with 1 transformer(s), applied=1
+2026-12-24 11:57:14 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.MutateManager with 2 transformer(s), applied=2
+2026-12-24 11:57:14 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.CellSystem with 1 transformer(s), applied=1
+2026-12-24 11:58:36 [INFO] [bootstrap] Genomeia mod loader starting
+2026-12-24 11:58:36 [INFO] [bootstrap] gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test
+2026-12-24 11:58:36 [INFO] [bootstrap] modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 11:58:36 [INFO] [bootstrap] gameJar=Genomeia-0.2.4.jar
+2026-12-24 11:58:36 [INFO] [bootstrap] found 3 mod(s)
+2026-12-24 11:58:36 [INFO] [hello-mod] loading mod 'Hello Mod' v1.0.0 entrypoint=example.hellomod.HelloMod
+2026-12-24 11:58:36 [INFO] [hello-mod] Hello from HelloMod! gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 11:58:36 [INFO] [hello-mod] wrote C:\Users\abdul\genomeia-modloader\mods\data\hello-mod\hello.txt
+2026-12-24 11:58:36 [INFO] [hello-mod] loaded OK
+2026-12-24 11:58:36 [INFO] [mutation-logger] loading mod 'Mutation Logger' v1.0.0 entrypoint=example.mutationlogger.MutationLoggerMod
+2026-12-24 11:58:36 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 11:58:36 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.mutationlogger.MutationLoggerHooks.onMutateCell()V
+2026-12-24 11:58:36 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.CellSystem
+2026-12-24 11:58:36 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.CellSystem.genomicTransformations(II)V -> example.mutationlogger.MutationLoggerHooks.onGenomicTransformations()V
+2026-12-24 11:58:36 [INFO] [mutation-logger] MutationLogger hooks registered
+2026-12-24 11:58:36 [INFO] [mutation-logger] loaded OK
+2026-12-24 11:58:36 [INFO] [random-mutation] loading mod 'Random Mutation' v1.0.0 entrypoint=example.randommutation.RandomMutationMod
+2026-12-24 11:58:36 [INFO] [random-mutation] setting boolean 'enabled' default=true
+2026-12-24 11:58:36 [INFO] [random-mutation] setting slider 'chance' [0.0..100.0] default=10.0%
+2026-12-24 11:58:36 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 11:58:36 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.randommutation.RandomMutationHooks.onMutateCell(Ljava/lang/Object;II)V
+2026-12-24 11:58:36 [INFO] [random-mutation] Random Mutation loaded (chance=10.0%)
+2026-12-24 11:58:36 [INFO] [random-mutation] loaded OK
+2026-12-24 11:58:36 [INFO] [bootstrap] restored 2 persisted setting value(s)
+2026-12-24 11:58:36 [INFO] [bootstrap] transformers registered: {io.github.some_example_name.old.systems.genomics.MutateManager=2, io.github.some_example_name.old.systems.genomics.CellSystem=1, io.github.some_example_name.old.game.MyGame=1}
+2026-12-24 11:58:36 [INFO] [bootstrap] launching game main class io.github.some_example_name.lwjgl3.Lwjgl3Launcher through mod classloader
+2026-12-24 11:58:36 [INFO] [classloader] loaded io.github.some_example_name.old.game.MyGame with 1 transformer(s), applied=1
+2026-12-24 11:58:36 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.MutateManager with 2 transformer(s), applied=2
+2026-12-24 11:58:36 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.CellSystem with 1 transformer(s), applied=1
+2026-12-24 12:00:22 [INFO] [bootstrap] Genomeia mod loader starting
+2026-12-24 12:00:22 [INFO] [bootstrap] gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test
+2026-12-24 12:00:22 [INFO] [bootstrap] modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 12:00:22 [INFO] [bootstrap] gameJar=Genomeia-0.2.4.jar
+2026-12-24 12:00:22 [INFO] [bootstrap] found 3 mod(s)
+2026-12-24 12:00:22 [INFO] [hello-mod] loading mod 'Hello Mod' v1.0.0 entrypoint=example.hellomod.HelloMod
+2026-12-24 12:00:22 [INFO] [hello-mod] Hello from HelloMod! gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 12:00:22 [INFO] [hello-mod] wrote C:\Users\abdul\genomeia-modloader\mods\data\hello-mod\hello.txt
+2026-12-24 12:00:22 [INFO] [hello-mod] loaded OK
+2026-12-24 12:00:22 [INFO] [mutation-logger] loading mod 'Mutation Logger' v1.0.0 entrypoint=example.mutationlogger.MutationLoggerMod
+2026-12-24 12:00:22 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 12:00:22 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.mutationlogger.MutationLoggerHooks.onMutateCell()V
+2026-12-24 12:00:22 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.CellSystem
+2026-12-24 12:00:22 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.CellSystem.genomicTransformations(II)V -> example.mutationlogger.MutationLoggerHooks.onGenomicTransformations()V
+2026-12-24 12:00:22 [INFO] [mutation-logger] MutationLogger hooks registered
+2026-12-24 12:00:22 [INFO] [mutation-logger] loaded OK
+2026-12-24 12:00:22 [INFO] [random-mutation] loading mod 'Random Mutation' v1.0.0 entrypoint=example.randommutation.RandomMutationMod
+2026-12-24 12:00:22 [INFO] [random-mutation] setting boolean 'enabled' default=true
+2026-12-24 12:00:22 [INFO] [random-mutation] setting slider 'chance' [0.0..100.0] default=10.0%
+2026-12-24 12:00:22 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 12:00:22 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.randommutation.RandomMutationHooks.onMutateCell(Ljava/lang/Object;II)V
+2026-12-24 12:00:22 [INFO] [random-mutation] Random Mutation loaded (chance=10.0%)
+2026-12-24 12:00:22 [INFO] [random-mutation] loaded OK
+2026-12-24 12:00:22 [INFO] [bootstrap] restored 2 persisted setting value(s)
+2026-12-24 12:00:22 [INFO] [bootstrap] transformers registered: {io.github.some_example_name.old.systems.genomics.MutateManager=2, io.github.some_example_name.old.systems.genomics.CellSystem=1, io.github.some_example_name.old.game.MyGame=1}
+2026-12-24 12:00:22 [INFO] [bootstrap] launching game main class io.github.some_example_name.lwjgl3.Lwjgl3Launcher through mod classloader
+2026-12-24 12:00:22 [INFO] [classloader] loaded io.github.some_example_name.old.game.MyGame with 1 transformer(s), applied=1
+2026-12-24 12:00:23 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.MutateManager with 2 transformer(s), applied=2
+2026-12-24 12:00:23 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.CellSystem with 1 transformer(s), applied=1
+2026-12-24 12:02:12 [INFO] [bootstrap] Genomeia mod loader starting
+2026-12-24 12:02:12 [INFO] [bootstrap] gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test
+2026-12-24 12:02:12 [INFO] [bootstrap] modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 12:02:12 [INFO] [bootstrap] gameJar=Genomeia-0.2.4.jar
+2026-12-24 12:02:12 [INFO] [bootstrap] found 3 mod(s)
+2026-12-24 12:02:12 [INFO] [hello-mod] loading mod 'Hello Mod' v1.0.0 entrypoint=example.hellomod.HelloMod
+2026-12-24 12:02:12 [INFO] [hello-mod] Hello from HelloMod! gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 12:02:12 [INFO] [hello-mod] wrote C:\Users\abdul\genomeia-modloader\mods\data\hello-mod\hello.txt
+2026-12-24 12:02:12 [INFO] [hello-mod] loaded OK
+2026-12-24 12:02:12 [INFO] [mutation-logger] loading mod 'Mutation Logger' v1.0.0 entrypoint=example.mutationlogger.MutationLoggerMod
+2026-12-24 12:02:12 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 12:02:12 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.mutationlogger.MutationLoggerHooks.onMutateCell()V
+2026-12-24 12:02:12 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.CellSystem
+2026-12-24 12:02:12 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.CellSystem.genomicTransformations(II)V -> example.mutationlogger.MutationLoggerHooks.onGenomicTransformations()V
+2026-12-24 12:02:12 [INFO] [mutation-logger] MutationLogger hooks registered
+2026-12-24 12:02:12 [INFO] [mutation-logger] loaded OK
+2026-12-24 12:02:12 [INFO] [random-mutation] loading mod 'Random Mutation' v1.0.0 entrypoint=example.randommutation.RandomMutationMod
+2026-12-24 12:02:12 [INFO] [random-mutation] setting boolean 'enabled' default=true
+2026-12-24 12:02:12 [INFO] [random-mutation] setting slider 'chance' [0.0..100.0] default=10.0%
+2026-12-24 12:02:12 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 12:02:12 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.randommutation.RandomMutationHooks.onMutateCell(Ljava/lang/Object;II)V
+2026-12-24 12:02:12 [INFO] [random-mutation] Random Mutation loaded (chance=10.0%)
+2026-12-24 12:02:12 [INFO] [random-mutation] loaded OK
+2026-12-24 12:02:12 [INFO] [bootstrap] restored 2 persisted setting value(s)
+2026-12-24 12:02:12 [INFO] [bootstrap] transformers registered: {io.github.some_example_name.old.systems.genomics.MutateManager=2, io.github.some_example_name.old.systems.genomics.CellSystem=1, io.github.some_example_name.old.game.MyGame=1}
+2026-12-24 12:02:12 [INFO] [bootstrap] launching game main class io.github.some_example_name.lwjgl3.Lwjgl3Launcher through mod classloader
+2026-12-24 12:02:12 [INFO] [classloader] loaded io.github.some_example_name.old.game.MyGame with 1 transformer(s), applied=1
+2026-12-24 12:02:13 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.MutateManager with 2 transformer(s), applied=2
+2026-12-24 12:02:13 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.CellSystem with 1 transformer(s), applied=1
+2026-12-24 12:03:45 [INFO] [bootstrap] Genomeia mod loader starting
+2026-12-24 12:03:45 [INFO] [bootstrap] gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test
+2026-12-24 12:03:45 [INFO] [bootstrap] modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 12:03:45 [INFO] [bootstrap] gameJar=Genomeia-0.2.4.jar
+2026-12-24 12:03:45 [INFO] [bootstrap] found 3 mod(s)
+2026-12-24 12:03:45 [INFO] [hello-mod] loading mod 'Hello Mod' v1.0.0 entrypoint=example.hellomod.HelloMod
+2026-12-24 12:03:45 [INFO] [hello-mod] Hello from HelloMod! gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 12:03:45 [INFO] [hello-mod] wrote C:\Users\abdul\genomeia-modloader\mods\data\hello-mod\hello.txt
+2026-12-24 12:03:45 [INFO] [hello-mod] loaded OK
+2026-12-24 12:03:45 [INFO] [mutation-logger] loading mod 'Mutation Logger' v1.0.0 entrypoint=example.mutationlogger.MutationLoggerMod
+2026-12-24 12:03:45 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 12:03:45 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.mutationlogger.MutationLoggerHooks.onMutateCell()V
+2026-12-24 12:03:45 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.CellSystem
+2026-12-24 12:03:45 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.CellSystem.genomicTransformations(II)V -> example.mutationlogger.MutationLoggerHooks.onGenomicTransformations()V
+2026-12-24 12:03:45 [INFO] [mutation-logger] MutationLogger hooks registered
+2026-12-24 12:03:45 [INFO] [mutation-logger] loaded OK
+2026-12-24 12:03:45 [INFO] [random-mutation] loading mod 'Random Mutation' v1.0.0 entrypoint=example.randommutation.RandomMutationMod
+2026-12-24 12:03:45 [INFO] [random-mutation] setting boolean 'enabled' default=true
+2026-12-24 12:03:45 [INFO] [random-mutation] setting slider 'chance' [0.0..100.0] default=10.0%
+2026-12-24 12:03:45 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 12:03:45 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.randommutation.RandomMutationHooks.onMutateCell(Ljava/lang/Object;II)V
+2026-12-24 12:03:45 [INFO] [random-mutation] Random Mutation loaded (chance=10.0%)
+2026-12-24 12:03:45 [INFO] [random-mutation] loaded OK
+2026-12-24 12:03:45 [INFO] [bootstrap] restored 2 persisted setting value(s)
+2026-12-24 12:03:45 [INFO] [bootstrap] transformers registered: {io.github.some_example_name.old.systems.genomics.MutateManager=2, io.github.some_example_name.old.systems.genomics.CellSystem=1, io.github.some_example_name.old.game.MyGame=1}
+2026-12-24 12:03:45 [INFO] [bootstrap] launching game main class io.github.some_example_name.lwjgl3.Lwjgl3Launcher through mod classloader
+2026-12-24 12:03:45 [INFO] [classloader] loaded io.github.some_example_name.old.game.MyGame with 1 transformer(s), applied=1
+2026-12-24 12:03:46 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.MutateManager with 2 transformer(s), applied=2
+2026-12-24 12:03:46 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.CellSystem with 1 transformer(s), applied=1
+2026-12-24 12:05:09 [INFO] [bootstrap] Genomeia mod loader starting
+2026-12-24 12:05:09 [INFO] [bootstrap] gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test
+2026-12-24 12:05:09 [INFO] [bootstrap] modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 12:05:09 [INFO] [bootstrap] gameJar=Genomeia-0.2.4.jar
+2026-12-24 12:05:09 [INFO] [bootstrap] found 3 mod(s)
+2026-12-24 12:05:09 [INFO] [hello-mod] loading mod 'Hello Mod' v1.0.0 entrypoint=example.hellomod.HelloMod
+2026-12-24 12:05:09 [INFO] [hello-mod] Hello from HelloMod! gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 12:05:09 [INFO] [hello-mod] wrote C:\Users\abdul\genomeia-modloader\mods\data\hello-mod\hello.txt
+2026-12-24 12:05:09 [INFO] [hello-mod] loaded OK
+2026-12-24 12:05:09 [INFO] [mutation-logger] loading mod 'Mutation Logger' v1.0.0 entrypoint=example.mutationlogger.MutationLoggerMod
+2026-12-24 12:05:09 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 12:05:09 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.mutationlogger.MutationLoggerHooks.onMutateCell()V
+2026-12-24 12:05:09 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.CellSystem
+2026-12-24 12:05:09 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.CellSystem.genomicTransformations(II)V -> example.mutationlogger.MutationLoggerHooks.onGenomicTransformations()V
+2026-12-24 12:05:09 [INFO] [mutation-logger] MutationLogger hooks registered
+2026-12-24 12:05:09 [INFO] [mutation-logger] loaded OK
+2026-12-24 12:05:09 [INFO] [random-mutation] loading mod 'Random Mutation' v1.0.0 entrypoint=example.randommutation.RandomMutationMod
+2026-12-24 12:05:09 [INFO] [random-mutation] setting boolean 'enabled' default=true
+2026-12-24 12:05:09 [INFO] [random-mutation] setting slider 'chance' [0.0..100.0] default=10.0%
+2026-12-24 12:05:09 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 12:05:09 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.randommutation.RandomMutationHooks.onMutateCell(Ljava/lang/Object;II)V
+2026-12-24 12:05:09 [INFO] [random-mutation] Random Mutation loaded (chance=10.0%)
+2026-12-24 12:05:09 [INFO] [random-mutation] loaded OK
+2026-12-24 12:05:09 [INFO] [bootstrap] restored 2 persisted setting value(s)
+2026-12-24 12:05:09 [INFO] [bootstrap] transformers registered: {io.github.some_example_name.old.systems.genomics.MutateManager=2, io.github.some_example_name.old.systems.genomics.CellSystem=1, io.github.some_example_name.old.game.MyGame=1}
+2026-12-24 12:05:09 [INFO] [bootstrap] launching game main class io.github.some_example_name.lwjgl3.Lwjgl3Launcher through mod classloader
+2026-12-24 12:05:09 [INFO] [classloader] loaded io.github.some_example_name.old.game.MyGame with 1 transformer(s), applied=1
+2026-12-24 12:05:10 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.MutateManager with 2 transformer(s), applied=2
+2026-12-24 12:05:10 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.CellSystem with 1 transformer(s), applied=1
+2026-12-24 12:06:37 [INFO] [bootstrap] Genomeia mod loader starting
+2026-12-24 12:06:37 [INFO] [bootstrap] gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test
+2026-12-24 12:06:37 [INFO] [bootstrap] modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 12:06:37 [INFO] [bootstrap] gameJar=Genomeia-0.2.4.jar
+2026-12-24 12:06:37 [INFO] [bootstrap] found 3 mod(s)
+2026-12-24 12:06:37 [INFO] [hello-mod] loading mod 'Hello Mod' v1.0.0 entrypoint=example.hellomod.HelloMod
+2026-12-24 12:06:37 [INFO] [hello-mod] Hello from HelloMod! gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 12:06:37 [INFO] [hello-mod] wrote C:\Users\abdul\genomeia-modloader\mods\data\hello-mod\hello.txt
+2026-12-24 12:06:37 [INFO] [hello-mod] loaded OK
+2026-12-24 12:06:37 [INFO] [mutation-logger] loading mod 'Mutation Logger' v1.0.0 entrypoint=example.mutationlogger.MutationLoggerMod
+2026-12-24 12:06:37 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 12:06:37 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.mutationlogger.MutationLoggerHooks.onMutateCell()V
+2026-12-24 12:06:37 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.CellSystem
+2026-12-24 12:06:37 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.CellSystem.genomicTransformations(II)V -> example.mutationlogger.MutationLoggerHooks.onGenomicTransformations()V
+2026-12-24 12:06:37 [INFO] [mutation-logger] MutationLogger hooks registered
+2026-12-24 12:06:37 [INFO] [mutation-logger] loaded OK
+2026-12-24 12:06:37 [INFO] [random-mutation] loading mod 'Random Mutation' v1.0.0 entrypoint=example.randommutation.RandomMutationMod
+2026-12-24 12:06:37 [INFO] [random-mutation] setting boolean 'enabled' default=true
+2026-12-24 12:06:37 [INFO] [random-mutation] setting slider 'chance' [0.0..100.0] default=10.0%
+2026-12-24 12:06:37 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 12:06:37 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.randommutation.RandomMutationHooks.onMutateCell(Ljava/lang/Object;II)V
+2026-12-24 12:06:37 [INFO] [random-mutation] Random Mutation loaded (chance=10.0%)
+2026-12-24 12:06:37 [INFO] [random-mutation] loaded OK
+2026-12-24 12:06:37 [INFO] [bootstrap] restored 2 persisted setting value(s)
+2026-12-24 12:06:37 [INFO] [bootstrap] transformers registered: {io.github.some_example_name.old.systems.genomics.MutateManager=2, io.github.some_example_name.old.systems.genomics.CellSystem=1, io.github.some_example_name.old.game.MyGame=1}
+2026-12-24 12:06:37 [INFO] [bootstrap] launching game main class io.github.some_example_name.lwjgl3.Lwjgl3Launcher through mod classloader
+2026-12-24 12:06:37 [INFO] [classloader] loaded io.github.some_example_name.old.game.MyGame with 1 transformer(s), applied=1
+2026-12-24 12:06:38 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.MutateManager with 2 transformer(s), applied=2
+2026-12-24 12:06:38 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.CellSystem with 1 transformer(s), applied=1
+2026-12-24 12:09:01 [INFO] [bootstrap] Genomeia mod loader starting
+2026-12-24 12:09:01 [INFO] [bootstrap] gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test
+2026-12-24 12:09:01 [INFO] [bootstrap] modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 12:09:01 [INFO] [bootstrap] gameJar=Genomeia-0.2.4.jar
+2026-12-24 12:09:01 [INFO] [bootstrap] found 3 mod(s)
+2026-12-24 12:09:01 [INFO] [hello-mod] loading mod 'Hello Mod' v1.0.0 entrypoint=example.hellomod.HelloMod
+2026-12-24 12:09:01 [INFO] [hello-mod] Hello from HelloMod! gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 12:09:01 [INFO] [hello-mod] wrote C:\Users\abdul\genomeia-modloader\mods\data\hello-mod\hello.txt
+2026-12-24 12:09:01 [INFO] [hello-mod] loaded OK
+2026-12-24 12:09:01 [INFO] [mutation-logger] loading mod 'Mutation Logger' v1.0.0 entrypoint=example.mutationlogger.MutationLoggerMod
+2026-12-24 12:09:01 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 12:09:01 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.mutationlogger.MutationLoggerHooks.onMutateCell()V
+2026-12-24 12:09:01 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.CellSystem
+2026-12-24 12:09:01 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.CellSystem.genomicTransformations(II)V -> example.mutationlogger.MutationLoggerHooks.onGenomicTransformations()V
+2026-12-24 12:09:01 [INFO] [mutation-logger] MutationLogger hooks registered
+2026-12-24 12:09:01 [INFO] [mutation-logger] loaded OK
+2026-12-24 12:09:01 [INFO] [random-mutation] loading mod 'Random Mutation' v1.0.0 entrypoint=example.randommutation.RandomMutationMod
+2026-12-24 12:09:01 [INFO] [random-mutation] setting boolean 'enabled' default=true
+2026-12-24 12:09:01 [INFO] [random-mutation] setting slider 'chance' [0.0..100.0] default=10.0%
+2026-12-24 12:09:01 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 12:09:01 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.randommutation.RandomMutationHooks.onMutateCell(Ljava/lang/Object;II)V
+2026-12-24 12:09:01 [INFO] [random-mutation] Random Mutation loaded (chance=10.0%)
+2026-12-24 12:09:01 [INFO] [random-mutation] loaded OK
+2026-12-24 12:09:01 [INFO] [bootstrap] restored 2 persisted setting value(s)
+2026-12-24 12:09:01 [INFO] [bootstrap] transformers registered: {io.github.some_example_name.old.systems.genomics.MutateManager=2, io.github.some_example_name.old.systems.genomics.CellSystem=1, io.github.some_example_name.old.game.MyGame=1}
+2026-12-24 12:09:01 [INFO] [bootstrap] launching game main class io.github.some_example_name.lwjgl3.Lwjgl3Launcher through mod classloader
+2026-12-24 12:09:01 [INFO] [classloader] loaded io.github.some_example_name.old.game.MyGame with 1 transformer(s), applied=1
+2026-12-24 12:09:02 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.MutateManager with 2 transformer(s), applied=2
+2026-12-24 12:09:02 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.CellSystem with 1 transformer(s), applied=1
+2026-12-24 12:09:34 [INFO] [bootstrap] Genomeia mod loader starting
+2026-12-24 12:09:34 [INFO] [bootstrap] gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test
+2026-12-24 12:09:34 [INFO] [bootstrap] modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 12:09:34 [INFO] [bootstrap] gameJar=Genomeia-0.2.4.jar
+2026-12-24 12:09:34 [INFO] [bootstrap] found 3 mod(s)
+2026-12-24 12:09:34 [INFO] [hello-mod] loading mod 'Hello Mod' v1.0.0 entrypoint=example.hellomod.HelloMod
+2026-12-24 12:09:34 [INFO] [hello-mod] Hello from HelloMod! gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 12:09:34 [INFO] [hello-mod] wrote C:\Users\abdul\genomeia-modloader\mods\data\hello-mod\hello.txt
+2026-12-24 12:09:34 [INFO] [hello-mod] loaded OK
+2026-12-24 12:09:34 [INFO] [mutation-logger] loading mod 'Mutation Logger' v1.0.0 entrypoint=example.mutationlogger.MutationLoggerMod
+2026-12-24 12:09:34 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 12:09:34 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.mutationlogger.MutationLoggerHooks.onMutateCell()V
+2026-12-24 12:09:34 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.CellSystem
+2026-12-24 12:09:34 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.CellSystem.genomicTransformations(II)V -> example.mutationlogger.MutationLoggerHooks.onGenomicTransformations()V
+2026-12-24 12:09:34 [INFO] [mutation-logger] MutationLogger hooks registered
+2026-12-24 12:09:34 [INFO] [mutation-logger] loaded OK
+2026-12-24 12:09:34 [INFO] [random-mutation] loading mod 'Random Mutation' v1.0.0 entrypoint=example.randommutation.RandomMutationMod
+2026-12-24 12:09:34 [INFO] [random-mutation] setting boolean 'enabled' default=true
+2026-12-24 12:09:34 [INFO] [random-mutation] setting slider 'chance' [0.0..100.0] default=10.0%
+2026-12-24 12:09:34 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 12:09:34 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.randommutation.RandomMutationHooks.onMutateCell(Ljava/lang/Object;II)V
+2026-12-24 12:09:34 [INFO] [random-mutation] Random Mutation loaded (chance=10.0%)
+2026-12-24 12:09:34 [INFO] [random-mutation] loaded OK
+2026-12-24 12:09:34 [INFO] [bootstrap] restored 2 persisted setting value(s)
+2026-12-24 12:09:34 [INFO] [bootstrap] transformers registered: {io.github.some_example_name.old.systems.genomics.MutateManager=2, io.github.some_example_name.old.systems.genomics.CellSystem=1, io.github.some_example_name.old.game.MyGame=1}
+2026-12-24 12:09:34 [INFO] [bootstrap] launching game main class io.github.some_example_name.lwjgl3.Lwjgl3Launcher through mod classloader
+2026-12-24 12:09:34 [INFO] [classloader] loaded io.github.some_example_name.old.game.MyGame with 1 transformer(s), applied=1
+2026-12-24 12:09:35 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.MutateManager with 2 transformer(s), applied=2
+2026-12-24 12:09:35 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.CellSystem with 1 transformer(s), applied=1
+2026-12-24 12:13:14 [INFO] [bootstrap] Genomeia mod loader starting
+2026-12-24 12:13:14 [INFO] [bootstrap] gameDir=C:\Users\abdul\Downloads\genomeia-windows
+2026-12-24 12:13:14 [INFO] [bootstrap] modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 12:13:14 [INFO] [bootstrap] gameJar=Genomeia-0.2.4.jar
+2026-12-24 12:13:14 [INFO] [bootstrap] found 3 mod(s)
+2026-12-24 12:13:14 [INFO] [hello-mod] loading mod 'Hello Mod' v1.0.0 entrypoint=example.hellomod.HelloMod
+2026-12-24 12:13:14 [INFO] [hello-mod] Hello from HelloMod! gameDir=C:\Users\abdul\Downloads\genomeia-windows modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 12:13:14 [INFO] [hello-mod] wrote C:\Users\abdul\genomeia-modloader\mods\data\hello-mod\hello.txt
+2026-12-24 12:13:14 [INFO] [hello-mod] loaded OK
+2026-12-24 12:13:14 [INFO] [mutation-logger] loading mod 'Mutation Logger' v1.0.0 entrypoint=example.mutationlogger.MutationLoggerMod
+2026-12-24 12:13:14 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 12:13:14 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.mutationlogger.MutationLoggerHooks.onMutateCell()V
+2026-12-24 12:13:14 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.CellSystem
+2026-12-24 12:13:14 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.CellSystem.genomicTransformations(II)V -> example.mutationlogger.MutationLoggerHooks.onGenomicTransformations()V
+2026-12-24 12:13:14 [INFO] [mutation-logger] MutationLogger hooks registered
+2026-12-24 12:13:14 [INFO] [mutation-logger] loaded OK
+2026-12-24 12:13:14 [INFO] [random-mutation] loading mod 'Random Mutation' v1.0.0 entrypoint=example.randommutation.RandomMutationMod
+2026-12-24 12:13:14 [INFO] [random-mutation] setting boolean 'enabled' default=true
+2026-12-24 12:13:14 [INFO] [random-mutation] setting slider 'chance' [0.0..100.0] default=10.0%
+2026-12-24 12:13:14 [INFO] [random-mutation] setting slider 'amount' [1.0..10.0] default=1.0
+2026-12-24 12:13:14 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 12:13:14 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.randommutation.RandomMutationHooks.onMutateCell(Ljava/lang/Object;II)V
+2026-12-24 12:13:14 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.OrganismSpawner
+2026-12-24 12:13:14 [INFO] [random-mutation] return-hook(this): io.github.some_example_name.old.systems.genomics.OrganismSpawner.spawn(IFFIFFFFF)I -> example.randommutation.RandomMutationHooks.onSpawnReturn(Ljava/lang/Object;I)V
+2026-12-24 12:13:14 [INFO] [random-mutation] Random Mutation loaded (chance=10.0%, amount=1.0)
+2026-12-24 12:13:14 [INFO] [random-mutation] loaded OK
+2026-12-24 12:13:14 [INFO] [bootstrap] restored 2 persisted setting value(s)
+2026-12-24 12:13:14 [INFO] [bootstrap] transformers registered: {io.github.some_example_name.old.systems.genomics.MutateManager=2, io.github.some_example_name.old.systems.genomics.CellSystem=1, io.github.some_example_name.old.systems.genomics.OrganismSpawner=1, io.github.some_example_name.old.game.MyGame=1}
+2026-12-24 12:13:14 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.MutateManager with 2 transformer(s), applied=2
+2026-12-24 12:13:14 [INFO] [dry-run] loaded io.github.some_example_name.old.systems.genomics.MutateManager transformsApplied=2
+2026-12-24 12:13:14 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.CellSystem with 1 transformer(s), applied=1
+2026-12-24 12:13:14 [INFO] [dry-run] loaded io.github.some_example_name.old.systems.genomics.CellSystem transformsApplied=1
+2026-12-24 12:13:14 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.OrganismSpawner with 1 transformer(s), applied=1
+2026-12-24 12:13:14 [INFO] [dry-run] loaded io.github.some_example_name.old.systems.genomics.OrganismSpawner transformsApplied=1
+2026-12-24 12:13:14 [INFO] [classloader] loaded io.github.some_example_name.old.game.MyGame with 1 transformer(s), applied=1
+2026-12-24 12:13:14 [INFO] [dry-run] loaded io.github.some_example_name.old.game.MyGame transformsApplied=1
+2026-12-24 12:13:14 [INFO] [dry-run] OK mods=3 targets=4 transformsApplied=5
+2026-12-24 12:13:18 [INFO] [bootstrap] Genomeia mod loader starting
+2026-12-24 12:13:18 [INFO] [bootstrap] gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test
+2026-12-24 12:13:18 [INFO] [bootstrap] modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 12:13:18 [INFO] [bootstrap] gameJar=Genomeia-0.2.4.jar
+2026-12-24 12:13:18 [INFO] [bootstrap] found 3 mod(s)
+2026-12-24 12:13:18 [INFO] [hello-mod] loading mod 'Hello Mod' v1.0.0 entrypoint=example.hellomod.HelloMod
+2026-12-24 12:13:18 [INFO] [hello-mod] Hello from HelloMod! gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 12:13:18 [INFO] [hello-mod] wrote C:\Users\abdul\genomeia-modloader\mods\data\hello-mod\hello.txt
+2026-12-24 12:13:18 [INFO] [hello-mod] loaded OK
+2026-12-24 12:13:18 [INFO] [mutation-logger] loading mod 'Mutation Logger' v1.0.0 entrypoint=example.mutationlogger.MutationLoggerMod
+2026-12-24 12:13:18 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 12:13:18 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.mutationlogger.MutationLoggerHooks.onMutateCell()V
+2026-12-24 12:13:18 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.CellSystem
+2026-12-24 12:13:18 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.CellSystem.genomicTransformations(II)V -> example.mutationlogger.MutationLoggerHooks.onGenomicTransformations()V
+2026-12-24 12:13:18 [INFO] [mutation-logger] MutationLogger hooks registered
+2026-12-24 12:13:18 [INFO] [mutation-logger] loaded OK
+2026-12-24 12:13:18 [INFO] [random-mutation] loading mod 'Random Mutation' v1.0.0 entrypoint=example.randommutation.RandomMutationMod
+2026-12-24 12:13:18 [INFO] [random-mutation] setting boolean 'enabled' default=true
+2026-12-24 12:13:18 [INFO] [random-mutation] setting slider 'chance' [0.0..100.0] default=10.0%
+2026-12-24 12:13:18 [INFO] [random-mutation] setting slider 'amount' [1.0..10.0] default=1.0
+2026-12-24 12:13:18 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 12:13:18 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.randommutation.RandomMutationHooks.onMutateCell(Ljava/lang/Object;II)V
+2026-12-24 12:13:18 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.OrganismSpawner
+2026-12-24 12:13:18 [INFO] [random-mutation] return-hook(this): io.github.some_example_name.old.systems.genomics.OrganismSpawner.spawn(IFFIFFFFF)I -> example.randommutation.RandomMutationHooks.onSpawnReturn(Ljava/lang/Object;I)V
+2026-12-24 12:13:18 [INFO] [random-mutation] Random Mutation loaded (chance=10.0%, amount=1.0)
+2026-12-24 12:13:18 [INFO] [random-mutation] loaded OK
+2026-12-24 12:13:18 [INFO] [bootstrap] restored 3 persisted setting value(s)
+2026-12-24 12:13:18 [INFO] [bootstrap] transformers registered: {io.github.some_example_name.old.systems.genomics.MutateManager=2, io.github.some_example_name.old.systems.genomics.CellSystem=1, io.github.some_example_name.old.systems.genomics.OrganismSpawner=1, io.github.some_example_name.old.game.MyGame=1}
+2026-12-24 12:13:18 [INFO] [bootstrap] launching game main class io.github.some_example_name.lwjgl3.Lwjgl3Launcher through mod classloader
+2026-12-24 12:13:18 [INFO] [classloader] loaded io.github.some_example_name.old.game.MyGame with 1 transformer(s), applied=1
+2026-12-24 12:13:19 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.OrganismSpawner with 1 transformer(s), applied=1
+2026-12-24 12:13:19 [ERROR] [bootstrap] game main threw: com.badlogic.gdx.utils.GdxRuntimeException: java.lang.VerifyError: Operand stack underflow
+Exception Details:
+  Location:
+    io/github/some_example_name/old/systems/genomics/OrganismSpawner.spawn(IFFIFFFFF)I @130: ireturn
+  Reason:
+    Attempt to pop empty stack.
+  Current Frame:
+    bci: @130
+    flags: { }
+    locals: { 'io/github/some_example_name/old/systems/genomics/OrganismSpawner', integer, float, float, integer, float, float, float, float, float, 'io/github/some_example_name/old/systems/genomics/genome/Genome', integer }
+    stack: { }
+  Bytecode:
+    0000000: 2ab4 0021 b600 2e1b b900 3402 00c0 0036
+    0000010: 3a0a 2ab4 001b 1b19 0ab6 0039 b900 3d01
+    0000020: 0019 0ab6 0041 032e 190a b600 4403 2eb6
+    0000030: 004a 360b 2ab4 001b 150b 190a b600 4e19
+    0000040: 0ab6 0052 59c6 0009 b600 57a7 0005 5702
+    0000050: b600 5b2a b400 1e24 2515 0417 0503 2ab4
+    0000060: 0024 b600 6015 0b03 1706 1707 1708 1709
+    0000070: 0b0b 0b03 0303 0112 6101 b800 672a 5fb8
+    0000080: 0098 ac                                
+  Stackmap Table:
+    full_frame(@78,{Object[#2],Integer,Float,Float,Integer,Float,Float,Float,Float,Float,Object[#54],Integer},{Object[#70],Integer,Object[#119],Object[#84]})
+    full_frame(@80,{Object[#2],Integer,Float,Float,Integer,Float,Float,Float,Float,Float,Object[#54],Integer},{Object[#70],Integer,Object[#119],Integer})
+
+2026-12-24 12:13:19 [ERROR] [bootstrap] loader failed, launching game without mods
+2026-12-24 12:13:59 [INFO] [bootstrap] Genomeia mod loader starting
+2026-12-24 12:13:59 [INFO] [bootstrap] gameDir=C:\Users\abdul\Downloads\genomeia-windows
+2026-12-24 12:13:59 [INFO] [bootstrap] modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 12:13:59 [INFO] [bootstrap] gameJar=Genomeia-0.2.4.jar
+2026-12-24 12:13:59 [INFO] [bootstrap] found 3 mod(s)
+2026-12-24 12:13:59 [INFO] [hello-mod] loading mod 'Hello Mod' v1.0.0 entrypoint=example.hellomod.HelloMod
+2026-12-24 12:13:59 [INFO] [hello-mod] Hello from HelloMod! gameDir=C:\Users\abdul\Downloads\genomeia-windows modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 12:13:59 [INFO] [hello-mod] wrote C:\Users\abdul\genomeia-modloader\mods\data\hello-mod\hello.txt
+2026-12-24 12:13:59 [INFO] [hello-mod] loaded OK
+2026-12-24 12:13:59 [INFO] [mutation-logger] loading mod 'Mutation Logger' v1.0.0 entrypoint=example.mutationlogger.MutationLoggerMod
+2026-12-24 12:13:59 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 12:13:59 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.mutationlogger.MutationLoggerHooks.onMutateCell()V
+2026-12-24 12:13:59 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.CellSystem
+2026-12-24 12:13:59 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.CellSystem.genomicTransformations(II)V -> example.mutationlogger.MutationLoggerHooks.onGenomicTransformations()V
+2026-12-24 12:13:59 [INFO] [mutation-logger] MutationLogger hooks registered
+2026-12-24 12:13:59 [INFO] [mutation-logger] loaded OK
+2026-12-24 12:13:59 [INFO] [random-mutation] loading mod 'Random Mutation' v1.0.0 entrypoint=example.randommutation.RandomMutationMod
+2026-12-24 12:13:59 [INFO] [random-mutation] setting boolean 'enabled' default=true
+2026-12-24 12:13:59 [INFO] [random-mutation] setting slider 'chance' [0.0..100.0] default=10.0%
+2026-12-24 12:13:59 [INFO] [random-mutation] setting slider 'amount' [1.0..10.0] default=1.0
+2026-12-24 12:13:59 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 12:13:59 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.randommutation.RandomMutationHooks.onMutateCell(Ljava/lang/Object;II)V
+2026-12-24 12:13:59 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.OrganismSpawner
+2026-12-24 12:13:59 [INFO] [random-mutation] return-hook(this): io.github.some_example_name.old.systems.genomics.OrganismSpawner.spawn(IFFIFFFFF)I -> example.randommutation.RandomMutationHooks.onSpawnReturn(Ljava/lang/Object;I)V
+2026-12-24 12:13:59 [INFO] [random-mutation] Random Mutation loaded (chance=10.0%, amount=1.0)
+2026-12-24 12:13:59 [INFO] [random-mutation] loaded OK
+2026-12-24 12:13:59 [INFO] [bootstrap] restored 3 persisted setting value(s)
+2026-12-24 12:13:59 [INFO] [bootstrap] transformers registered: {io.github.some_example_name.old.systems.genomics.MutateManager=2, io.github.some_example_name.old.systems.genomics.CellSystem=1, io.github.some_example_name.old.systems.genomics.OrganismSpawner=1, io.github.some_example_name.old.game.MyGame=1}
+2026-12-24 12:13:59 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.MutateManager with 2 transformer(s), applied=2
+2026-12-24 12:13:59 [INFO] [dry-run] loaded io.github.some_example_name.old.systems.genomics.MutateManager transformsApplied=2
+2026-12-24 12:13:59 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.CellSystem with 1 transformer(s), applied=1
+2026-12-24 12:13:59 [INFO] [dry-run] loaded io.github.some_example_name.old.systems.genomics.CellSystem transformsApplied=1
+2026-12-24 12:13:59 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.OrganismSpawner with 1 transformer(s), applied=1
+2026-12-24 12:13:59 [INFO] [dry-run] loaded io.github.some_example_name.old.systems.genomics.OrganismSpawner transformsApplied=1
+2026-12-24 12:13:59 [INFO] [classloader] loaded io.github.some_example_name.old.game.MyGame with 1 transformer(s), applied=1
+2026-12-24 12:13:59 [INFO] [dry-run] loaded io.github.some_example_name.old.game.MyGame transformsApplied=1
+2026-12-24 12:13:59 [INFO] [dry-run] OK mods=3 targets=4 transformsApplied=5
+2026-12-24 12:13:59 [INFO] [bootstrap] Genomeia mod loader starting
+2026-12-24 12:13:59 [INFO] [bootstrap] gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test
+2026-12-24 12:13:59 [INFO] [bootstrap] modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 12:13:59 [INFO] [bootstrap] gameJar=Genomeia-0.2.4.jar
+2026-12-24 12:13:59 [INFO] [bootstrap] found 3 mod(s)
+2026-12-24 12:13:59 [INFO] [hello-mod] loading mod 'Hello Mod' v1.0.0 entrypoint=example.hellomod.HelloMod
+2026-12-24 12:13:59 [INFO] [hello-mod] Hello from HelloMod! gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 12:13:59 [INFO] [hello-mod] wrote C:\Users\abdul\genomeia-modloader\mods\data\hello-mod\hello.txt
+2026-12-24 12:13:59 [INFO] [hello-mod] loaded OK
+2026-12-24 12:13:59 [INFO] [mutation-logger] loading mod 'Mutation Logger' v1.0.0 entrypoint=example.mutationlogger.MutationLoggerMod
+2026-12-24 12:13:59 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 12:13:59 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.mutationlogger.MutationLoggerHooks.onMutateCell()V
+2026-12-24 12:13:59 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.CellSystem
+2026-12-24 12:13:59 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.CellSystem.genomicTransformations(II)V -> example.mutationlogger.MutationLoggerHooks.onGenomicTransformations()V
+2026-12-24 12:13:59 [INFO] [mutation-logger] MutationLogger hooks registered
+2026-12-24 12:13:59 [INFO] [mutation-logger] loaded OK
+2026-12-24 12:13:59 [INFO] [random-mutation] loading mod 'Random Mutation' v1.0.0 entrypoint=example.randommutation.RandomMutationMod
+2026-12-24 12:13:59 [INFO] [random-mutation] setting boolean 'enabled' default=true
+2026-12-24 12:13:59 [INFO] [random-mutation] setting slider 'chance' [0.0..100.0] default=10.0%
+2026-12-24 12:13:59 [INFO] [random-mutation] setting slider 'amount' [1.0..10.0] default=1.0
+2026-12-24 12:13:59 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 12:13:59 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.randommutation.RandomMutationHooks.onMutateCell(Ljava/lang/Object;II)V
+2026-12-24 12:13:59 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.OrganismSpawner
+2026-12-24 12:13:59 [INFO] [random-mutation] return-hook(this): io.github.some_example_name.old.systems.genomics.OrganismSpawner.spawn(IFFIFFFFF)I -> example.randommutation.RandomMutationHooks.onSpawnReturn(Ljava/lang/Object;I)V
+2026-12-24 12:13:59 [INFO] [random-mutation] Random Mutation loaded (chance=10.0%, amount=1.0)
+2026-12-24 12:13:59 [INFO] [random-mutation] loaded OK
+2026-12-24 12:13:59 [INFO] [bootstrap] restored 3 persisted setting value(s)
+2026-12-24 12:13:59 [INFO] [bootstrap] transformers registered: {io.github.some_example_name.old.systems.genomics.MutateManager=2, io.github.some_example_name.old.systems.genomics.CellSystem=1, io.github.some_example_name.old.systems.genomics.OrganismSpawner=1, io.github.some_example_name.old.game.MyGame=1}
+2026-12-24 12:13:59 [INFO] [bootstrap] launching game main class io.github.some_example_name.lwjgl3.Lwjgl3Launcher through mod classloader
+2026-12-24 12:14:00 [INFO] [classloader] loaded io.github.some_example_name.old.game.MyGame with 1 transformer(s), applied=1
+2026-12-24 12:14:00 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.OrganismSpawner with 1 transformer(s), applied=1
+2026-12-24 12:14:00 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.MutateManager with 2 transformer(s), applied=2
+2026-12-24 12:14:00 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.CellSystem with 1 transformer(s), applied=1
+2026-12-24 12:16:24 [INFO] [bootstrap] Genomeia mod loader starting
+2026-12-24 12:16:24 [INFO] [bootstrap] gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test
+2026-12-24 12:16:24 [INFO] [bootstrap] modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 12:16:24 [INFO] [bootstrap] gameJar=Genomeia-0.2.4.jar
+2026-12-24 12:16:24 [INFO] [bootstrap] found 3 mod(s)
+2026-12-24 12:16:24 [INFO] [hello-mod] loading mod 'Hello Mod' v1.0.0 entrypoint=example.hellomod.HelloMod
+2026-12-24 12:16:24 [INFO] [hello-mod] Hello from HelloMod! gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 12:16:24 [INFO] [hello-mod] wrote C:\Users\abdul\genomeia-modloader\mods\data\hello-mod\hello.txt
+2026-12-24 12:16:24 [INFO] [hello-mod] loaded OK
+2026-12-24 12:16:24 [INFO] [mutation-logger] loading mod 'Mutation Logger' v1.0.0 entrypoint=example.mutationlogger.MutationLoggerMod
+2026-12-24 12:16:24 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 12:16:24 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.mutationlogger.MutationLoggerHooks.onMutateCell()V
+2026-12-24 12:16:24 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.CellSystem
+2026-12-24 12:16:24 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.CellSystem.genomicTransformations(II)V -> example.mutationlogger.MutationLoggerHooks.onGenomicTransformations()V
+2026-12-24 12:16:24 [INFO] [mutation-logger] MutationLogger hooks registered
+2026-12-24 12:16:24 [INFO] [mutation-logger] loaded OK
+2026-12-24 12:16:24 [INFO] [random-mutation] loading mod 'Random Mutation' v1.0.0 entrypoint=example.randommutation.RandomMutationMod
+2026-12-24 12:16:24 [INFO] [random-mutation] setting boolean 'enabled' default=true
+2026-12-24 12:16:24 [INFO] [random-mutation] setting slider 'chance' [0.0..100.0] default=10.0%
+2026-12-24 12:16:24 [INFO] [random-mutation] setting slider 'amount' [1.0..10.0] default=1.0
+2026-12-24 12:16:24 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 12:16:24 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.randommutation.RandomMutationHooks.onMutateCell(Ljava/lang/Object;II)V
+2026-12-24 12:16:24 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.OrganismSpawner
+2026-12-24 12:16:24 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.systems.genomics.OrganismSpawner.spawn(IFFIFFFFF)I -> example.randommutation.RandomMutationHooks.onSpawnEntry(Ljava/lang/Object;IFFIFFFFF)V
+2026-12-24 12:16:24 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.OrganismSpawner
+2026-12-24 12:16:24 [INFO] [random-mutation] return-hook(this): io.github.some_example_name.old.systems.genomics.OrganismSpawner.spawn(IFFIFFFFF)I -> example.randommutation.RandomMutationHooks.onSpawnReturn(Ljava/lang/Object;I)V
+2026-12-24 12:16:24 [INFO] [random-mutation] Random Mutation loaded (chance=10.0%, amount=1.0)
+2026-12-24 12:16:24 [INFO] [random-mutation] loaded OK
+2026-12-24 12:16:24 [INFO] [bootstrap] restored 3 persisted setting value(s)
+2026-12-24 12:16:24 [INFO] [bootstrap] transformers registered: {io.github.some_example_name.old.systems.genomics.MutateManager=2, io.github.some_example_name.old.systems.genomics.CellSystem=1, io.github.some_example_name.old.systems.genomics.OrganismSpawner=2, io.github.some_example_name.old.game.MyGame=1}
+2026-12-24 12:16:24 [INFO] [bootstrap] launching game main class io.github.some_example_name.lwjgl3.Lwjgl3Launcher through mod classloader
+2026-12-24 12:16:24 [INFO] [classloader] loaded io.github.some_example_name.old.game.MyGame with 1 transformer(s), applied=1
+2026-12-24 12:16:25 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.OrganismSpawner with 2 transformer(s), applied=2
+2026-12-24 12:16:25 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.MutateManager with 2 transformer(s), applied=2
+2026-12-24 12:16:25 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.CellSystem with 1 transformer(s), applied=1
+2026-12-24 12:19:46 [INFO] [bootstrap] Genomeia mod loader starting
+2026-12-24 12:19:46 [INFO] [bootstrap] gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test
+2026-12-24 12:19:46 [INFO] [bootstrap] modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 12:19:46 [INFO] [bootstrap] gameJar=Genomeia-0.2.4.jar
+2026-12-24 12:19:46 [INFO] [bootstrap] found 3 mod(s)
+2026-12-24 12:19:46 [INFO] [hello-mod] loading mod 'Hello Mod' v1.0.0 entrypoint=example.hellomod.HelloMod
+2026-12-24 12:19:46 [INFO] [hello-mod] Hello from HelloMod! gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 12:19:46 [INFO] [hello-mod] wrote C:\Users\abdul\genomeia-modloader\mods\data\hello-mod\hello.txt
+2026-12-24 12:19:46 [INFO] [hello-mod] loaded OK
+2026-12-24 12:19:46 [INFO] [mutation-logger] loading mod 'Mutation Logger' v1.0.0 entrypoint=example.mutationlogger.MutationLoggerMod
+2026-12-24 12:19:46 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 12:19:46 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.mutationlogger.MutationLoggerHooks.onMutateCell()V
+2026-12-24 12:19:46 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.CellSystem
+2026-12-24 12:19:46 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.CellSystem.genomicTransformations(II)V -> example.mutationlogger.MutationLoggerHooks.onGenomicTransformations()V
+2026-12-24 12:19:46 [INFO] [mutation-logger] MutationLogger hooks registered
+2026-12-24 12:19:46 [INFO] [mutation-logger] loaded OK
+2026-12-24 12:19:46 [INFO] [random-mutation] loading mod 'Random Mutation' v1.0.0 entrypoint=example.randommutation.RandomMutationMod
+2026-12-24 12:19:46 [INFO] [random-mutation] setting boolean 'enabled' default=true
+2026-12-24 12:19:46 [INFO] [random-mutation] setting slider 'chance' [0.0..100.0] default=10.0%
+2026-12-24 12:19:46 [INFO] [random-mutation] setting slider 'amount' [1.0..10.0] default=1.0
+2026-12-24 12:19:46 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 12:19:46 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.randommutation.RandomMutationHooks.onMutateCell(Ljava/lang/Object;II)V
+2026-12-24 12:19:46 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.OrganismSpawner
+2026-12-24 12:19:46 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.systems.genomics.OrganismSpawner.spawn(IFFIFFFFF)I -> example.randommutation.RandomMutationHooks.onSpawnEntry(Ljava/lang/Object;IFFIFFFFF)V
+2026-12-24 12:19:46 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.OrganismSpawner
+2026-12-24 12:19:46 [INFO] [random-mutation] return-hook(this): io.github.some_example_name.old.systems.genomics.OrganismSpawner.spawn(IFFIFFFFF)I -> example.randommutation.RandomMutationHooks.onSpawnReturn(Ljava/lang/Object;I)V
+2026-12-24 12:19:46 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.commands.UserCommandManager
+2026-12-24 12:19:46 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.commands.UserCommandManager.applyCommand(Lio/github/some_example_name/old/commands/PlayerCommand;)V -> example.randommutation.RandomMutationHooks.onApplyCommand(Ljava/lang/Object;Ljava/lang/Object;)V
+2026-12-24 12:19:46 [INFO] [random-mutation] Random Mutation loaded (chance=10.0%, amount=1.0)
+2026-12-24 12:19:46 [INFO] [random-mutation] loaded OK
+2026-12-24 12:19:46 [INFO] [bootstrap] restored 3 persisted setting value(s)
+2026-12-24 12:19:46 [INFO] [bootstrap] transformers registered: {io.github.some_example_name.old.systems.genomics.MutateManager=2, io.github.some_example_name.old.systems.genomics.CellSystem=1, io.github.some_example_name.old.systems.genomics.OrganismSpawner=2, io.github.some_example_name.old.commands.UserCommandManager=1, io.github.some_example_name.old.game.MyGame=1}
+2026-12-24 12:19:46 [INFO] [bootstrap] launching game main class io.github.some_example_name.lwjgl3.Lwjgl3Launcher through mod classloader
+2026-12-24 12:19:46 [INFO] [classloader] loaded io.github.some_example_name.old.game.MyGame with 1 transformer(s), applied=1
+2026-12-24 12:19:47 [INFO] [classloader] loaded io.github.some_example_name.old.commands.UserCommandManager with 1 transformer(s), applied=1
+2026-12-24 12:19:47 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.OrganismSpawner with 2 transformer(s), applied=2
+2026-12-24 12:19:47 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.MutateManager with 2 transformer(s), applied=2
+2026-12-24 12:19:47 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.CellSystem with 1 transformer(s), applied=1
+2026-12-24 12:22:09 [INFO] [bootstrap] Genomeia mod loader starting
+2026-12-24 12:22:09 [INFO] [bootstrap] gameDir=C:\Users\abdul\Downloads\genomeia-windows
+2026-12-24 12:22:09 [INFO] [bootstrap] modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 12:22:09 [INFO] [bootstrap] gameJar=Genomeia-0.2.4.jar
+2026-12-24 12:22:09 [INFO] [bootstrap] found 3 mod(s)
+2026-12-24 12:22:09 [INFO] [hello-mod] loading mod 'Hello Mod' v1.0.0 entrypoint=example.hellomod.HelloMod
+2026-12-24 12:22:09 [INFO] [hello-mod] Hello from HelloMod! gameDir=C:\Users\abdul\Downloads\genomeia-windows modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 12:22:09 [INFO] [hello-mod] wrote C:\Users\abdul\genomeia-modloader\mods\data\hello-mod\hello.txt
+2026-12-24 12:22:09 [INFO] [hello-mod] loaded OK
+2026-12-24 12:22:09 [INFO] [mutation-logger] loading mod 'Mutation Logger' v1.0.0 entrypoint=example.mutationlogger.MutationLoggerMod
+2026-12-24 12:22:09 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 12:22:09 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.mutationlogger.MutationLoggerHooks.onMutateCell()V
+2026-12-24 12:22:09 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.CellSystem
+2026-12-24 12:22:09 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.CellSystem.genomicTransformations(II)V -> example.mutationlogger.MutationLoggerHooks.onGenomicTransformations()V
+2026-12-24 12:22:09 [INFO] [mutation-logger] MutationLogger hooks registered
+2026-12-24 12:22:09 [INFO] [mutation-logger] loaded OK
+2026-12-24 12:22:09 [INFO] [random-mutation] loading mod 'Random Mutation' v1.0.0 entrypoint=example.randommutation.RandomMutationMod
+2026-12-24 12:22:09 [INFO] [random-mutation] setting boolean 'enabled' default=true
+2026-12-24 12:22:09 [INFO] [random-mutation] setting slider 'chance' [0.0..100.0] default=10.0%
+2026-12-24 12:22:09 [INFO] [random-mutation] setting slider 'amount' [1.0..10.0] default=1.0
+2026-12-24 12:22:09 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 12:22:09 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.randommutation.RandomMutationHooks.onMutateCell(Ljava/lang/Object;II)V
+2026-12-24 12:22:09 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.OrganismSpawner
+2026-12-24 12:22:09 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.systems.genomics.OrganismSpawner.spawn(IFFIFFFFF)I -> example.randommutation.RandomMutationHooks.onSpawnEntry(Ljava/lang/Object;IFFIFFFFF)V
+2026-12-24 12:22:09 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.OrganismSpawner
+2026-12-24 12:22:09 [INFO] [random-mutation] return-hook(this): io.github.some_example_name.old.systems.genomics.OrganismSpawner.spawn(IFFIFFFFF)I -> example.randommutation.RandomMutationHooks.onSpawnReturn(Ljava/lang/Object;I)V
+2026-12-24 12:22:09 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.commands.UserCommandManager
+2026-12-24 12:22:09 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.commands.UserCommandManager.applyCommand(Lio/github/some_example_name/old/commands/PlayerCommand;)V -> example.randommutation.RandomMutationHooks.onApplyCommand(Ljava/lang/Object;Ljava/lang/Object;)V
+2026-12-24 12:22:09 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.commands.UserCommandManager
+2026-12-24 12:22:09 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.commands.UserCommandManager.push(Lio/github/some_example_name/old/commands/PlayerCommand;)V -> example.randommutation.RandomMutationHooks.onPushPlayer(Ljava/lang/Object;Ljava/lang/Object;)V
+2026-12-24 12:22:09 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.commands.UserCommandManager
+2026-12-24 12:22:09 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.commands.UserCommandManager.pushInternal(Lio/github/some_example_name/old/commands/PlayerCommand;)V -> example.randommutation.RandomMutationHooks.onPushInternal(Ljava/lang/Object;Ljava/lang/Object;)V
+2026-12-24 12:22:09 [INFO] [random-mutation] Random Mutation loaded (chance=10.0%, amount=1.0)
+2026-12-24 12:22:09 [INFO] [random-mutation] loaded OK
+2026-12-24 12:22:09 [INFO] [bootstrap] restored 3 persisted setting value(s)
+2026-12-24 12:22:09 [INFO] [bootstrap] transformers registered: {io.github.some_example_name.old.systems.genomics.MutateManager=2, io.github.some_example_name.old.systems.genomics.CellSystem=1, io.github.some_example_name.old.systems.genomics.OrganismSpawner=2, io.github.some_example_name.old.commands.UserCommandManager=3, io.github.some_example_name.old.game.MyGame=1}
+2026-12-24 12:22:09 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.MutateManager with 2 transformer(s), applied=2
+2026-12-24 12:22:09 [INFO] [dry-run] loaded io.github.some_example_name.old.systems.genomics.MutateManager transformsApplied=2
+2026-12-24 12:22:09 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.CellSystem with 1 transformer(s), applied=1
+2026-12-24 12:22:09 [INFO] [dry-run] loaded io.github.some_example_name.old.systems.genomics.CellSystem transformsApplied=1
+2026-12-24 12:22:09 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.OrganismSpawner with 2 transformer(s), applied=2
+2026-12-24 12:22:09 [INFO] [dry-run] loaded io.github.some_example_name.old.systems.genomics.OrganismSpawner transformsApplied=2
+2026-12-24 12:22:09 [INFO] [classloader] loaded io.github.some_example_name.old.commands.UserCommandManager with 3 transformer(s), applied=3
+2026-12-24 12:22:09 [INFO] [dry-run] loaded io.github.some_example_name.old.commands.UserCommandManager transformsApplied=3
+2026-12-24 12:22:09 [INFO] [classloader] loaded io.github.some_example_name.old.game.MyGame with 1 transformer(s), applied=1
+2026-12-24 12:22:09 [INFO] [dry-run] loaded io.github.some_example_name.old.game.MyGame transformsApplied=1
+2026-12-24 12:22:09 [INFO] [dry-run] OK mods=3 targets=5 transformsApplied=9
+2026-12-24 12:22:09 [INFO] [bootstrap] Genomeia mod loader starting
+2026-12-24 12:22:09 [INFO] [bootstrap] gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test
+2026-12-24 12:22:09 [INFO] [bootstrap] modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 12:22:09 [INFO] [bootstrap] gameJar=Genomeia-0.2.4.jar
+2026-12-24 12:22:09 [INFO] [bootstrap] found 3 mod(s)
+2026-12-24 12:22:09 [INFO] [hello-mod] loading mod 'Hello Mod' v1.0.0 entrypoint=example.hellomod.HelloMod
+2026-12-24 12:22:09 [INFO] [hello-mod] Hello from HelloMod! gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 12:22:09 [INFO] [hello-mod] wrote C:\Users\abdul\genomeia-modloader\mods\data\hello-mod\hello.txt
+2026-12-24 12:22:09 [INFO] [hello-mod] loaded OK
+2026-12-24 12:22:09 [INFO] [mutation-logger] loading mod 'Mutation Logger' v1.0.0 entrypoint=example.mutationlogger.MutationLoggerMod
+2026-12-24 12:22:09 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 12:22:09 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.mutationlogger.MutationLoggerHooks.onMutateCell()V
+2026-12-24 12:22:09 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.CellSystem
+2026-12-24 12:22:09 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.CellSystem.genomicTransformations(II)V -> example.mutationlogger.MutationLoggerHooks.onGenomicTransformations()V
+2026-12-24 12:22:09 [INFO] [mutation-logger] MutationLogger hooks registered
+2026-12-24 12:22:09 [INFO] [mutation-logger] loaded OK
+2026-12-24 12:22:09 [INFO] [random-mutation] loading mod 'Random Mutation' v1.0.0 entrypoint=example.randommutation.RandomMutationMod
+2026-12-24 12:22:09 [INFO] [random-mutation] setting boolean 'enabled' default=true
+2026-12-24 12:22:09 [INFO] [random-mutation] setting slider 'chance' [0.0..100.0] default=10.0%
+2026-12-24 12:22:09 [INFO] [random-mutation] setting slider 'amount' [1.0..10.0] default=1.0
+2026-12-24 12:22:09 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 12:22:09 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.randommutation.RandomMutationHooks.onMutateCell(Ljava/lang/Object;II)V
+2026-12-24 12:22:09 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.OrganismSpawner
+2026-12-24 12:22:09 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.systems.genomics.OrganismSpawner.spawn(IFFIFFFFF)I -> example.randommutation.RandomMutationHooks.onSpawnEntry(Ljava/lang/Object;IFFIFFFFF)V
+2026-12-24 12:22:09 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.OrganismSpawner
+2026-12-24 12:22:09 [INFO] [random-mutation] return-hook(this): io.github.some_example_name.old.systems.genomics.OrganismSpawner.spawn(IFFIFFFFF)I -> example.randommutation.RandomMutationHooks.onSpawnReturn(Ljava/lang/Object;I)V
+2026-12-24 12:22:09 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.commands.UserCommandManager
+2026-12-24 12:22:09 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.commands.UserCommandManager.applyCommand(Lio/github/some_example_name/old/commands/PlayerCommand;)V -> example.randommutation.RandomMutationHooks.onApplyCommand(Ljava/lang/Object;Ljava/lang/Object;)V
+2026-12-24 12:22:09 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.commands.UserCommandManager
+2026-12-24 12:22:09 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.commands.UserCommandManager.push(Lio/github/some_example_name/old/commands/PlayerCommand;)V -> example.randommutation.RandomMutationHooks.onPushPlayer(Ljava/lang/Object;Ljava/lang/Object;)V
+2026-12-24 12:22:09 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.commands.UserCommandManager
+2026-12-24 12:22:09 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.commands.UserCommandManager.pushInternal(Lio/github/some_example_name/old/commands/PlayerCommand;)V -> example.randommutation.RandomMutationHooks.onPushInternal(Ljava/lang/Object;Ljava/lang/Object;)V
+2026-12-24 12:22:09 [INFO] [random-mutation] Random Mutation loaded (chance=10.0%, amount=1.0)
+2026-12-24 12:22:09 [INFO] [random-mutation] loaded OK
+2026-12-24 12:22:09 [INFO] [bootstrap] restored 3 persisted setting value(s)
+2026-12-24 12:22:09 [INFO] [bootstrap] transformers registered: {io.github.some_example_name.old.systems.genomics.MutateManager=2, io.github.some_example_name.old.systems.genomics.CellSystem=1, io.github.some_example_name.old.systems.genomics.OrganismSpawner=2, io.github.some_example_name.old.commands.UserCommandManager=3, io.github.some_example_name.old.game.MyGame=1}
+2026-12-24 12:22:09 [INFO] [bootstrap] launching game main class io.github.some_example_name.lwjgl3.Lwjgl3Launcher through mod classloader
+2026-12-24 12:22:09 [INFO] [classloader] loaded io.github.some_example_name.old.game.MyGame with 1 transformer(s), applied=1
+2026-12-24 12:22:10 [INFO] [classloader] loaded io.github.some_example_name.old.commands.UserCommandManager with 3 transformer(s), applied=3
+2026-12-24 12:22:10 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.OrganismSpawner with 2 transformer(s), applied=2
+2026-12-24 12:22:10 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.MutateManager with 2 transformer(s), applied=2
+2026-12-24 12:22:10 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.CellSystem with 1 transformer(s), applied=1
+2026-12-24 12:24:27 [INFO] [bootstrap] Genomeia mod loader starting
+2026-12-24 12:24:27 [INFO] [bootstrap] gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test
+2026-12-24 12:24:27 [INFO] [bootstrap] modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 12:24:27 [INFO] [bootstrap] gameJar=Genomeia-0.2.4.jar
+2026-12-24 12:24:27 [INFO] [bootstrap] found 3 mod(s)
+2026-12-24 12:24:27 [INFO] [hello-mod] loading mod 'Hello Mod' v1.0.0 entrypoint=example.hellomod.HelloMod
+2026-12-24 12:24:27 [INFO] [hello-mod] Hello from HelloMod! gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 12:24:27 [INFO] [hello-mod] wrote C:\Users\abdul\genomeia-modloader\mods\data\hello-mod\hello.txt
+2026-12-24 12:24:27 [INFO] [hello-mod] loaded OK
+2026-12-24 12:24:27 [INFO] [mutation-logger] loading mod 'Mutation Logger' v1.0.0 entrypoint=example.mutationlogger.MutationLoggerMod
+2026-12-24 12:24:27 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 12:24:27 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.mutationlogger.MutationLoggerHooks.onMutateCell()V
+2026-12-24 12:24:27 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.CellSystem
+2026-12-24 12:24:27 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.CellSystem.genomicTransformations(II)V -> example.mutationlogger.MutationLoggerHooks.onGenomicTransformations()V
+2026-12-24 12:24:27 [INFO] [mutation-logger] MutationLogger hooks registered
+2026-12-24 12:24:27 [INFO] [mutation-logger] loaded OK
+2026-12-24 12:24:27 [INFO] [random-mutation] loading mod 'Random Mutation' v1.0.0 entrypoint=example.randommutation.RandomMutationMod
+2026-12-24 12:24:27 [INFO] [random-mutation] setting boolean 'enabled' default=true
+2026-12-24 12:24:27 [INFO] [random-mutation] setting slider 'chance' [0.0..100.0] default=10.0%
+2026-12-24 12:24:27 [INFO] [random-mutation] setting slider 'amount' [1.0..10.0] default=1.0
+2026-12-24 12:24:27 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 12:24:27 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.randommutation.RandomMutationHooks.onMutateCell(Ljava/lang/Object;II)V
+2026-12-24 12:24:27 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.OrganismSpawner
+2026-12-24 12:24:27 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.systems.genomics.OrganismSpawner.spawn(IFFIFFFFF)I -> example.randommutation.RandomMutationHooks.onSpawnEntry(Ljava/lang/Object;IFFIFFFFF)V
+2026-12-24 12:24:27 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.OrganismSpawner
+2026-12-24 12:24:27 [INFO] [random-mutation] return-hook(this): io.github.some_example_name.old.systems.genomics.OrganismSpawner.spawn(IFFIFFFFF)I -> example.randommutation.RandomMutationHooks.onSpawnReturn(Ljava/lang/Object;I)V
+2026-12-24 12:24:27 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.commands.UserCommandManager
+2026-12-24 12:24:27 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.commands.UserCommandManager.applyCommand(Lio/github/some_example_name/old/commands/PlayerCommand;)V -> example.randommutation.RandomMutationHooks.onApplyCommand(Ljava/lang/Object;Ljava/lang/Object;)V
+2026-12-24 12:24:27 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.commands.UserCommandManager
+2026-12-24 12:24:27 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.commands.UserCommandManager.push(Lio/github/some_example_name/old/commands/PlayerCommand;)V -> example.randommutation.RandomMutationHooks.onPushPlayer(Ljava/lang/Object;Ljava/lang/Object;)V
+2026-12-24 12:24:27 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.commands.UserCommandManager
+2026-12-24 12:24:27 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.commands.UserCommandManager.pushInternal(Lio/github/some_example_name/old/commands/PlayerCommand;)V -> example.randommutation.RandomMutationHooks.onPushInternal(Ljava/lang/Object;Ljava/lang/Object;)V
+2026-12-24 12:24:27 [INFO] [random-mutation] Random Mutation loaded (chance=10.0%, amount=1.0)
+2026-12-24 12:24:27 [INFO] [random-mutation] loaded OK
+2026-12-24 12:24:27 [INFO] [bootstrap] restored 3 persisted setting value(s)
+2026-12-24 12:24:27 [INFO] [bootstrap] transformers registered: {io.github.some_example_name.old.systems.genomics.MutateManager=2, io.github.some_example_name.old.systems.genomics.CellSystem=1, io.github.some_example_name.old.systems.genomics.OrganismSpawner=2, io.github.some_example_name.old.commands.UserCommandManager=3, io.github.some_example_name.old.game.MyGame=1}
+2026-12-24 12:24:27 [INFO] [bootstrap] launching game main class io.github.some_example_name.lwjgl3.Lwjgl3Launcher through mod classloader
+2026-12-24 12:24:27 [INFO] [classloader] loaded io.github.some_example_name.old.game.MyGame with 1 transformer(s), applied=1
+2026-12-24 12:24:28 [INFO] [classloader] loaded io.github.some_example_name.old.commands.UserCommandManager with 3 transformer(s), applied=3
+2026-12-24 12:24:28 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.OrganismSpawner with 2 transformer(s), applied=2
+2026-12-24 12:24:28 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.MutateManager with 2 transformer(s), applied=2
+2026-12-24 12:24:28 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.CellSystem with 1 transformer(s), applied=1
+2026-12-24 13:16:04 [INFO] [bootstrap] Genomeia mod loader starting
+2026-12-24 13:16:04 [INFO] [bootstrap] gameDir=C:\Users\abdul\Downloads\genomeia-windows
+2026-12-24 13:16:04 [INFO] [bootstrap] modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 13:16:04 [INFO] [bootstrap] gameJar=Genomeia-0.2.4.jar
+2026-12-24 13:16:04 [INFO] [bootstrap] found 3 mod(s)
+2026-12-24 13:16:04 [INFO] [hello-mod] loading mod 'Hello Mod' v1.0.0 entrypoint=example.hellomod.HelloMod
+2026-12-24 13:16:04 [INFO] [hello-mod] Hello from HelloMod! gameDir=C:\Users\abdul\Downloads\genomeia-windows modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 13:16:04 [INFO] [hello-mod] wrote C:\Users\abdul\genomeia-modloader\mods\data\hello-mod\hello.txt
+2026-12-24 13:16:04 [INFO] [hello-mod] loaded OK
+2026-12-24 13:16:04 [INFO] [mutation-logger] loading mod 'Mutation Logger' v1.0.0 entrypoint=example.mutationlogger.MutationLoggerMod
+2026-12-24 13:16:04 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 13:16:04 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.mutationlogger.MutationLoggerHooks.onMutateCell()V
+2026-12-24 13:16:04 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.CellSystem
+2026-12-24 13:16:04 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.CellSystem.genomicTransformations(II)V -> example.mutationlogger.MutationLoggerHooks.onGenomicTransformations()V
+2026-12-24 13:16:04 [INFO] [mutation-logger] MutationLogger hooks registered
+2026-12-24 13:16:04 [INFO] [mutation-logger] loaded OK
+2026-12-24 13:16:04 [INFO] [random-mutation] loading mod 'Random Mutation' v1.0.0 entrypoint=example.randommutation.RandomMutationMod
+2026-12-24 13:16:04 [INFO] [random-mutation] setting boolean 'enabled' default=true
+2026-12-24 13:16:04 [INFO] [random-mutation] setting slider 'chance' [0.0..100.0] default=10.0%
+2026-12-24 13:16:04 [INFO] [random-mutation] setting slider 'amount' [1.0..10.0] default=1.0
+2026-12-24 13:16:04 [INFO] [random-mutation] setting slider 'weight' [0.0..100.0] default=10.0
+2026-12-24 13:16:04 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 13:16:04 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.randommutation.RandomMutationHooks.onMutateCell(Ljava/lang/Object;II)V
+2026-12-24 13:16:04 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.OrganismSpawner
+2026-12-24 13:16:04 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.systems.genomics.OrganismSpawner.spawn(IFFIFFFFF)I -> example.randommutation.RandomMutationHooks.onSpawnEntry(Ljava/lang/Object;IFFIFFFFF)V
+2026-12-24 13:16:04 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.OrganismSpawner
+2026-12-24 13:16:04 [INFO] [random-mutation] return-hook(this): io.github.some_example_name.old.systems.genomics.OrganismSpawner.spawn(IFFIFFFFF)I -> example.randommutation.RandomMutationHooks.onSpawnReturn(Ljava/lang/Object;I)V
+2026-12-24 13:16:04 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.commands.UserCommandManager
+2026-12-24 13:16:04 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.commands.UserCommandManager.applyCommand(Lio/github/some_example_name/old/commands/PlayerCommand;)V -> example.randommutation.RandomMutationHooks.onApplyCommand(Ljava/lang/Object;Ljava/lang/Object;)V
+2026-12-24 13:16:04 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.commands.UserCommandManager
+2026-12-24 13:16:04 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.commands.UserCommandManager.push(Lio/github/some_example_name/old/commands/PlayerCommand;)V -> example.randommutation.RandomMutationHooks.onPushPlayer(Ljava/lang/Object;Ljava/lang/Object;)V
+2026-12-24 13:16:04 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.commands.UserCommandManager
+2026-12-24 13:16:04 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.commands.UserCommandManager.pushInternal(Lio/github/some_example_name/old/commands/PlayerCommand;)V -> example.randommutation.RandomMutationHooks.onPushInternal(Ljava/lang/Object;Ljava/lang/Object;)V
+2026-12-24 13:16:04 [INFO] [random-mutation] Random Mutation loaded (chance=10.0%, amount=1.0, weight=10.0)
+2026-12-24 13:16:04 [INFO] [random-mutation] loaded OK
+2026-12-24 13:16:04 [INFO] [bootstrap] restored 3 persisted setting value(s)
+2026-12-24 13:16:04 [INFO] [bootstrap] transformers registered: {io.github.some_example_name.old.systems.genomics.MutateManager=2, io.github.some_example_name.old.systems.genomics.CellSystem=1, io.github.some_example_name.old.systems.genomics.OrganismSpawner=2, io.github.some_example_name.old.commands.UserCommandManager=3, io.github.some_example_name.old.game.MyGame=1}
+2026-12-24 13:16:04 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.MutateManager with 2 transformer(s), applied=2
+2026-12-24 13:16:04 [INFO] [dry-run] loaded io.github.some_example_name.old.systems.genomics.MutateManager transformsApplied=2
+2026-12-24 13:16:04 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.CellSystem with 1 transformer(s), applied=1
+2026-12-24 13:16:04 [INFO] [dry-run] loaded io.github.some_example_name.old.systems.genomics.CellSystem transformsApplied=1
+2026-12-24 13:16:04 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.OrganismSpawner with 2 transformer(s), applied=2
+2026-12-24 13:16:04 [INFO] [dry-run] loaded io.github.some_example_name.old.systems.genomics.OrganismSpawner transformsApplied=2
+2026-12-24 13:16:04 [INFO] [classloader] loaded io.github.some_example_name.old.commands.UserCommandManager with 3 transformer(s), applied=3
+2026-12-24 13:16:04 [INFO] [dry-run] loaded io.github.some_example_name.old.commands.UserCommandManager transformsApplied=3
+2026-12-24 13:16:04 [INFO] [classloader] loaded io.github.some_example_name.old.game.MyGame with 1 transformer(s), applied=1
+2026-12-24 13:16:04 [INFO] [dry-run] loaded io.github.some_example_name.old.game.MyGame transformsApplied=1
+2026-12-24 13:16:04 [INFO] [dry-run] OK mods=3 targets=5 transformsApplied=9
+2026-12-24 13:17:02 [INFO] [bootstrap] Genomeia mod loader starting
+2026-12-24 13:17:02 [INFO] [bootstrap] gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test
+2026-12-24 13:17:02 [INFO] [bootstrap] modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 13:17:02 [INFO] [bootstrap] gameJar=Genomeia-0.2.4.jar
+2026-12-24 13:17:03 [INFO] [bootstrap] found 3 mod(s)
+2026-12-24 13:17:03 [INFO] [hello-mod] loading mod 'Hello Mod' v1.0.0 entrypoint=example.hellomod.HelloMod
+2026-12-24 13:17:03 [INFO] [hello-mod] Hello from HelloMod! gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 13:17:03 [INFO] [hello-mod] wrote C:\Users\abdul\genomeia-modloader\mods\data\hello-mod\hello.txt
+2026-12-24 13:17:03 [INFO] [hello-mod] loaded OK
+2026-12-24 13:17:03 [INFO] [mutation-logger] loading mod 'Mutation Logger' v1.0.0 entrypoint=example.mutationlogger.MutationLoggerMod
+2026-12-24 13:17:03 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 13:17:03 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.mutationlogger.MutationLoggerHooks.onMutateCell()V
+2026-12-24 13:17:03 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.CellSystem
+2026-12-24 13:17:03 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.CellSystem.genomicTransformations(II)V -> example.mutationlogger.MutationLoggerHooks.onGenomicTransformations()V
+2026-12-24 13:17:03 [INFO] [mutation-logger] MutationLogger hooks registered
+2026-12-24 13:17:03 [INFO] [mutation-logger] loaded OK
+2026-12-24 13:17:03 [INFO] [random-mutation] loading mod 'Random Mutation' v1.0.0 entrypoint=example.randommutation.RandomMutationMod
+2026-12-24 13:17:03 [INFO] [random-mutation] setting boolean 'enabled' default=true
+2026-12-24 13:17:03 [INFO] [random-mutation] setting slider 'chance' [0.0..100.0] default=10.0%
+2026-12-24 13:17:03 [INFO] [random-mutation] setting slider 'amount' [1.0..10.0] default=1.0
+2026-12-24 13:17:03 [INFO] [random-mutation] setting slider 'weight' [0.0..100.0] default=10.0
+2026-12-24 13:17:03 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 13:17:03 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.randommutation.RandomMutationHooks.onMutateCell(Ljava/lang/Object;II)V
+2026-12-24 13:17:03 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.OrganismSpawner
+2026-12-24 13:17:03 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.systems.genomics.OrganismSpawner.spawn(IFFIFFFFF)I -> example.randommutation.RandomMutationHooks.onSpawnEntry(Ljava/lang/Object;IFFIFFFFF)V
+2026-12-24 13:17:03 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.OrganismSpawner
+2026-12-24 13:17:03 [INFO] [random-mutation] return-hook(this): io.github.some_example_name.old.systems.genomics.OrganismSpawner.spawn(IFFIFFFFF)I -> example.randommutation.RandomMutationHooks.onSpawnReturn(Ljava/lang/Object;I)V
+2026-12-24 13:17:03 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.commands.UserCommandManager
+2026-12-24 13:17:03 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.commands.UserCommandManager.applyCommand(Lio/github/some_example_name/old/commands/PlayerCommand;)V -> example.randommutation.RandomMutationHooks.onApplyCommand(Ljava/lang/Object;Ljava/lang/Object;)V
+2026-12-24 13:17:03 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.commands.UserCommandManager
+2026-12-24 13:17:03 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.commands.UserCommandManager.push(Lio/github/some_example_name/old/commands/PlayerCommand;)V -> example.randommutation.RandomMutationHooks.onPushPlayer(Ljava/lang/Object;Ljava/lang/Object;)V
+2026-12-24 13:17:03 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.commands.UserCommandManager
+2026-12-24 13:17:03 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.commands.UserCommandManager.pushInternal(Lio/github/some_example_name/old/commands/PlayerCommand;)V -> example.randommutation.RandomMutationHooks.onPushInternal(Ljava/lang/Object;Ljava/lang/Object;)V
+2026-12-24 13:17:03 [INFO] [random-mutation] Random Mutation loaded (chance=10.0%, amount=1.0, weight=10.0)
+2026-12-24 13:17:03 [INFO] [random-mutation] loaded OK
+2026-12-24 13:17:03 [INFO] [bootstrap] restored 4 persisted setting value(s)
+2026-12-24 13:17:03 [INFO] [bootstrap] transformers registered: {io.github.some_example_name.old.systems.genomics.MutateManager=2, io.github.some_example_name.old.systems.genomics.CellSystem=1, io.github.some_example_name.old.systems.genomics.OrganismSpawner=2, io.github.some_example_name.old.commands.UserCommandManager=3, io.github.some_example_name.old.game.MyGame=1}
+2026-12-24 13:17:03 [INFO] [bootstrap] launching game main class io.github.some_example_name.lwjgl3.Lwjgl3Launcher through mod classloader
+2026-12-24 13:17:03 [INFO] [classloader] loaded io.github.some_example_name.old.game.MyGame with 1 transformer(s), applied=1
+2026-12-24 13:17:03 [INFO] [classloader] loaded io.github.some_example_name.old.commands.UserCommandManager with 3 transformer(s), applied=3
+2026-12-24 13:17:03 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.OrganismSpawner with 2 transformer(s), applied=2
+2026-12-24 13:17:03 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.MutateManager with 2 transformer(s), applied=2
+2026-12-24 13:17:03 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.CellSystem with 1 transformer(s), applied=1
+2026-12-24 13:23:25 [INFO] [bootstrap] Genomeia mod loader starting
+2026-12-24 13:23:25 [INFO] [bootstrap] gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test
+2026-12-24 13:23:25 [INFO] [bootstrap] modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 13:23:25 [INFO] [bootstrap] gameJar=Genomeia-0.2.4.jar
+2026-12-24 13:23:25 [INFO] [bootstrap] found 3 mod(s)
+2026-12-24 13:23:25 [INFO] [hello-mod] loading mod 'Hello Mod' v1.0.0 entrypoint=example.hellomod.HelloMod
+2026-12-24 13:23:25 [INFO] [hello-mod] Hello from HelloMod! gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 13:23:25 [INFO] [hello-mod] wrote C:\Users\abdul\genomeia-modloader\mods\data\hello-mod\hello.txt
+2026-12-24 13:23:25 [INFO] [hello-mod] loaded OK
+2026-12-24 13:23:25 [INFO] [mutation-logger] loading mod 'Mutation Logger' v1.0.0 entrypoint=example.mutationlogger.MutationLoggerMod
+2026-12-24 13:23:25 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 13:23:25 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.mutationlogger.MutationLoggerHooks.onMutateCell()V
+2026-12-24 13:23:25 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.CellSystem
+2026-12-24 13:23:25 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.CellSystem.genomicTransformations(II)V -> example.mutationlogger.MutationLoggerHooks.onGenomicTransformations()V
+2026-12-24 13:23:25 [INFO] [mutation-logger] MutationLogger hooks registered
+2026-12-24 13:23:25 [INFO] [mutation-logger] loaded OK
+2026-12-24 13:23:25 [INFO] [random-mutation] loading mod 'Random Mutation' v1.0.0 entrypoint=example.randommutation.RandomMutationMod
+2026-12-24 13:23:25 [INFO] [random-mutation] setting boolean 'enabled' default=true
+2026-12-24 13:23:25 [INFO] [random-mutation] setting slider 'chance' [0.0..100.0] default=10.0%
+2026-12-24 13:23:25 [INFO] [random-mutation] setting slider 'amount' [1.0..10.0] default=1.0
+2026-12-24 13:23:25 [INFO] [random-mutation] setting slider 'weight' [0.0..100.0] default=10.0
+2026-12-24 13:23:25 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 13:23:25 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.randommutation.RandomMutationHooks.onMutateCell(Ljava/lang/Object;II)V
+2026-12-24 13:23:25 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.OrganismSpawner
+2026-12-24 13:23:25 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.systems.genomics.OrganismSpawner.spawn(IFFIFFFFF)I -> example.randommutation.RandomMutationHooks.onSpawnEntry(Ljava/lang/Object;IFFIFFFFF)V
+2026-12-24 13:23:25 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.OrganismSpawner
+2026-12-24 13:23:25 [INFO] [random-mutation] return-hook(this): io.github.some_example_name.old.systems.genomics.OrganismSpawner.spawn(IFFIFFFFF)I -> example.randommutation.RandomMutationHooks.onSpawnReturn(Ljava/lang/Object;I)V
+2026-12-24 13:23:25 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.commands.UserCommandManager
+2026-12-24 13:23:25 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.commands.UserCommandManager.applyCommand(Lio/github/some_example_name/old/commands/PlayerCommand;)V -> example.randommutation.RandomMutationHooks.onApplyCommand(Ljava/lang/Object;Ljava/lang/Object;)V
+2026-12-24 13:23:25 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.commands.UserCommandManager
+2026-12-24 13:23:25 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.commands.UserCommandManager.push(Lio/github/some_example_name/old/commands/PlayerCommand;)V -> example.randommutation.RandomMutationHooks.onPushPlayer(Ljava/lang/Object;Ljava/lang/Object;)V
+2026-12-24 13:23:25 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.commands.UserCommandManager
+2026-12-24 13:23:25 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.commands.UserCommandManager.pushInternal(Lio/github/some_example_name/old/commands/PlayerCommand;)V -> example.randommutation.RandomMutationHooks.onPushInternal(Ljava/lang/Object;Ljava/lang/Object;)V
+2026-12-24 13:23:25 [INFO] [random-mutation] Random Mutation loaded (chance=10.0%, amount=1.0, weight=10.0)
+2026-12-24 13:23:25 [INFO] [random-mutation] loaded OK
+2026-12-24 13:23:25 [INFO] [bootstrap] restored 4 persisted setting value(s)
+2026-12-24 13:23:25 [INFO] [bootstrap] transformers registered: {io.github.some_example_name.old.systems.genomics.MutateManager=2, io.github.some_example_name.old.systems.genomics.CellSystem=1, io.github.some_example_name.old.systems.genomics.OrganismSpawner=2, io.github.some_example_name.old.commands.UserCommandManager=3, io.github.some_example_name.old.game.MyGame=1}
+2026-12-24 13:23:25 [INFO] [bootstrap] launching game main class io.github.some_example_name.lwjgl3.Lwjgl3Launcher through mod classloader
+2026-12-24 13:23:25 [INFO] [classloader] loaded io.github.some_example_name.old.game.MyGame with 1 transformer(s), applied=1
+2026-12-24 13:23:26 [INFO] [classloader] loaded io.github.some_example_name.old.commands.UserCommandManager with 3 transformer(s), applied=3
+2026-12-24 13:23:26 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.OrganismSpawner with 2 transformer(s), applied=2
+2026-12-24 13:23:26 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.MutateManager with 2 transformer(s), applied=2
+2026-12-24 13:23:26 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.CellSystem with 1 transformer(s), applied=1
+2026-12-24 21:37:12 [INFO] [bootstrap] Genomeia mod loader starting
+2026-12-24 21:37:12 [INFO] [bootstrap] gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test
+2026-12-24 21:37:12 [INFO] [bootstrap] modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 21:37:12 [INFO] [bootstrap] gameJar=Genomeia-0.2.4.jar
+2026-12-24 21:37:12 [INFO] [bootstrap] found 3 mod(s)
+2026-12-24 21:37:12 [INFO] [hello-mod] loading mod 'Hello Mod' v1.0.0 entrypoint=example.hellomod.HelloMod
+2026-12-24 21:37:12 [INFO] [hello-mod] Hello from HelloMod! gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 21:37:12 [INFO] [hello-mod] wrote C:\Users\abdul\genomeia-modloader\mods\data\hello-mod\hello.txt
+2026-12-24 21:37:12 [INFO] [hello-mod] loaded OK
+2026-12-24 21:37:12 [INFO] [mutation-logger] loading mod 'Mutation Logger' v1.0.0 entrypoint=example.mutationlogger.MutationLoggerMod
+2026-12-24 21:37:12 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 21:37:12 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.mutationlogger.MutationLoggerHooks.onMutateCell()V
+2026-12-24 21:37:12 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.CellSystem
+2026-12-24 21:37:12 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.CellSystem.genomicTransformations(II)V -> example.mutationlogger.MutationLoggerHooks.onGenomicTransformations()V
+2026-12-24 21:37:12 [INFO] [mutation-logger] MutationLogger hooks registered
+2026-12-24 21:37:12 [INFO] [mutation-logger] loaded OK
+2026-12-24 21:37:12 [INFO] [random-mutation] loading mod 'Random Mutation' v1.0.0 entrypoint=example.randommutation.RandomMutationMod
+2026-12-24 21:37:12 [INFO] [random-mutation] setting boolean 'enabled' default=true
+2026-12-24 21:37:12 [INFO] [random-mutation] setting slider 'chance' [0.0..100.0] default=10.0%
+2026-12-24 21:37:12 [INFO] [random-mutation] setting slider 'amount' [1.0..10.0] default=1.0
+2026-12-24 21:37:12 [INFO] [random-mutation] setting slider 'weight' [0.0..100.0] default=10.0
+2026-12-24 21:37:12 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 21:37:12 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.randommutation.RandomMutationHooks.onMutateCell(Ljava/lang/Object;II)V
+2026-12-24 21:37:12 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.OrganismSpawner
+2026-12-24 21:37:12 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.systems.genomics.OrganismSpawner.spawn(IFFIFFFFF)I -> example.randommutation.RandomMutationHooks.onSpawnEntry(Ljava/lang/Object;IFFIFFFFF)V
+2026-12-24 21:37:12 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.OrganismSpawner
+2026-12-24 21:37:12 [INFO] [random-mutation] return-hook(this): io.github.some_example_name.old.systems.genomics.OrganismSpawner.spawn(IFFIFFFFF)I -> example.randommutation.RandomMutationHooks.onSpawnReturn(Ljava/lang/Object;I)V
+2026-12-24 21:37:12 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.commands.UserCommandManager
+2026-12-24 21:37:12 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.commands.UserCommandManager.applyCommand(Lio/github/some_example_name/old/commands/PlayerCommand;)V -> example.randommutation.RandomMutationHooks.onApplyCommand(Ljava/lang/Object;Ljava/lang/Object;)V
+2026-12-24 21:37:12 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.commands.UserCommandManager
+2026-12-24 21:37:12 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.commands.UserCommandManager.push(Lio/github/some_example_name/old/commands/PlayerCommand;)V -> example.randommutation.RandomMutationHooks.onPushPlayer(Ljava/lang/Object;Ljava/lang/Object;)V
+2026-12-24 21:37:12 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.commands.UserCommandManager
+2026-12-24 21:37:12 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.commands.UserCommandManager.pushInternal(Lio/github/some_example_name/old/commands/PlayerCommand;)V -> example.randommutation.RandomMutationHooks.onPushInternal(Ljava/lang/Object;Ljava/lang/Object;)V
+2026-12-24 21:37:12 [INFO] [random-mutation] Random Mutation loaded (chance=10.0%, amount=1.0, weight=10.0)
+2026-12-24 21:37:12 [INFO] [random-mutation] loaded OK
+2026-12-24 21:37:12 [INFO] [bootstrap] restored 4 persisted setting value(s)
+2026-12-24 21:37:12 [INFO] [bootstrap] transformers registered: {io.github.some_example_name.old.systems.genomics.MutateManager=2, io.github.some_example_name.old.systems.genomics.CellSystem=1, io.github.some_example_name.old.systems.genomics.OrganismSpawner=2, io.github.some_example_name.old.commands.UserCommandManager=3, io.github.some_example_name.old.game.MyGame=1}
+2026-12-24 21:37:12 [INFO] [bootstrap] launching game main class io.github.some_example_name.lwjgl3.Lwjgl3Launcher through mod classloader
+2026-12-24 21:37:13 [INFO] [classloader] loaded io.github.some_example_name.old.game.MyGame with 1 transformer(s), applied=1
+2026-12-24 21:37:14 [INFO] [classloader] loaded io.github.some_example_name.old.commands.UserCommandManager with 3 transformer(s), applied=3
+2026-12-24 21:37:14 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.OrganismSpawner with 2 transformer(s), applied=2
+2026-12-24 21:37:14 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.MutateManager with 2 transformer(s), applied=2
+2026-12-24 21:37:14 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.CellSystem with 1 transformer(s), applied=1
+2026-12-24 21:43:23 [INFO] [bootstrap] Genomeia mod loader starting
+2026-12-24 21:43:23 [INFO] [bootstrap] gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test17
+2026-12-24 21:43:23 [INFO] [bootstrap] modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 21:43:23 [INFO] [bootstrap] gameJar=Genomeia-0.2.4.jar
+2026-12-24 21:43:23 [INFO] [bootstrap] found 3 mod(s)
+2026-12-24 21:43:23 [INFO] [hello-mod] loading mod 'Hello Mod' v1.0.0 entrypoint=example.hellomod.HelloMod
+2026-12-24 21:43:23 [INFO] [hello-mod] Hello from HelloMod! gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test17 modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 21:43:23 [INFO] [hello-mod] wrote C:\Users\abdul\genomeia-modloader\mods\data\hello-mod\hello.txt
+2026-12-24 21:43:23 [INFO] [hello-mod] loaded OK
+2026-12-24 21:43:23 [INFO] [mutation-logger] loading mod 'Mutation Logger' v1.0.0 entrypoint=example.mutationlogger.MutationLoggerMod
+2026-12-24 21:43:23 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 21:43:23 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.mutationlogger.MutationLoggerHooks.onMutateCell()V
+2026-12-24 21:43:23 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.CellSystem
+2026-12-24 21:43:23 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.CellSystem.genomicTransformations(II)V -> example.mutationlogger.MutationLoggerHooks.onGenomicTransformations()V
+2026-12-24 21:43:23 [INFO] [mutation-logger] MutationLogger hooks registered
+2026-12-24 21:43:23 [INFO] [mutation-logger] loaded OK
+2026-12-24 21:43:23 [INFO] [random-mutation] loading mod 'Random Mutation' v1.0.0 entrypoint=example.randommutation.RandomMutationMod
+2026-12-24 21:43:23 [INFO] [random-mutation] setting boolean 'enabled' default=true
+2026-12-24 21:43:23 [INFO] [random-mutation] setting slider 'chance' [0.0..100.0] default=10.0%
+2026-12-24 21:43:23 [INFO] [random-mutation] setting slider 'amount' [1.0..10.0] default=1.0
+2026-12-24 21:43:23 [INFO] [random-mutation] setting slider 'weight' [0.0..100.0] default=10.0
+2026-12-24 21:43:23 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 21:43:23 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.randommutation.RandomMutationHooks.onMutateCell(Ljava/lang/Object;II)V
+2026-12-24 21:43:23 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.OrganismSpawner
+2026-12-24 21:43:23 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.systems.genomics.OrganismSpawner.spawn(IFFIFFFFF)I -> example.randommutation.RandomMutationHooks.onSpawnEntry(Ljava/lang/Object;IFFIFFFFF)V
+2026-12-24 21:43:23 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.OrganismSpawner
+2026-12-24 21:43:23 [INFO] [random-mutation] return-hook(this): io.github.some_example_name.old.systems.genomics.OrganismSpawner.spawn(IFFIFFFFF)I -> example.randommutation.RandomMutationHooks.onSpawnReturn(Ljava/lang/Object;I)V
+2026-12-24 21:43:23 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.commands.UserCommandManager
+2026-12-24 21:43:23 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.commands.UserCommandManager.applyCommand(Lio/github/some_example_name/old/commands/PlayerCommand;)V -> example.randommutation.RandomMutationHooks.onApplyCommand(Ljava/lang/Object;Ljava/lang/Object;)V
+2026-12-24 21:43:23 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.commands.UserCommandManager
+2026-12-24 21:43:23 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.commands.UserCommandManager.push(Lio/github/some_example_name/old/commands/PlayerCommand;)V -> example.randommutation.RandomMutationHooks.onPushPlayer(Ljava/lang/Object;Ljava/lang/Object;)V
+2026-12-24 21:43:23 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.commands.UserCommandManager
+2026-12-24 21:43:23 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.commands.UserCommandManager.pushInternal(Lio/github/some_example_name/old/commands/PlayerCommand;)V -> example.randommutation.RandomMutationHooks.onPushInternal(Ljava/lang/Object;Ljava/lang/Object;)V
+2026-12-24 21:43:23 [INFO] [random-mutation] Random Mutation loaded (chance=10.0%, amount=1.0, weight=10.0)
+2026-12-24 21:43:23 [INFO] [random-mutation] loaded OK
+2026-12-24 21:43:23 [INFO] [bootstrap] restored 4 persisted setting value(s)
+2026-12-24 21:43:23 [INFO] [bootstrap] transformers registered: {io.github.some_example_name.old.systems.genomics.MutateManager=2, io.github.some_example_name.old.systems.genomics.CellSystem=1, io.github.some_example_name.old.systems.genomics.OrganismSpawner=2, io.github.some_example_name.old.commands.UserCommandManager=3, io.github.some_example_name.old.game.MyGame=1}
+2026-12-24 21:43:23 [INFO] [bootstrap] launching game main class io.github.some_example_name.lwjgl3.Lwjgl3Launcher through mod classloader
+2026-12-24 21:43:24 [INFO] [classloader] loaded io.github.some_example_name.old.game.MyGame with 1 transformer(s), applied=1
+2026-12-24 21:43:24 [INFO] [classloader] loaded io.github.some_example_name.old.commands.UserCommandManager with 3 transformer(s), applied=3
+2026-12-24 21:43:24 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.OrganismSpawner with 2 transformer(s), applied=2
+2026-12-24 21:43:24 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.MutateManager with 2 transformer(s), applied=2
+2026-12-24 21:43:24 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.CellSystem with 1 transformer(s), applied=1
+2026-12-24 21:46:56 [INFO] [bootstrap] Genomeia mod loader starting
+2026-12-24 21:46:56 [INFO] [bootstrap] gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test
+2026-12-24 21:46:56 [INFO] [bootstrap] modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 21:46:56 [INFO] [bootstrap] gameJar=Genomeia-0.2.4.jar
+2026-12-24 21:46:56 [INFO] [bootstrap] found 3 mod(s)
+2026-12-24 21:46:56 [INFO] [hello-mod] loading mod 'Hello Mod' v1.0.0 entrypoint=example.hellomod.HelloMod
+2026-12-24 21:46:56 [INFO] [hello-mod] Hello from HelloMod! gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 21:46:56 [INFO] [hello-mod] wrote C:\Users\abdul\genomeia-modloader\mods\data\hello-mod\hello.txt
+2026-12-24 21:46:56 [INFO] [hello-mod] loaded OK
+2026-12-24 21:46:56 [INFO] [mutation-logger] loading mod 'Mutation Logger' v1.0.0 entrypoint=example.mutationlogger.MutationLoggerMod
+2026-12-24 21:46:56 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 21:46:56 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.mutationlogger.MutationLoggerHooks.onMutateCell()V
+2026-12-24 21:46:56 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.CellSystem
+2026-12-24 21:46:56 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.CellSystem.genomicTransformations(II)V -> example.mutationlogger.MutationLoggerHooks.onGenomicTransformations()V
+2026-12-24 21:46:56 [INFO] [mutation-logger] MutationLogger hooks registered
+2026-12-24 21:46:56 [INFO] [mutation-logger] loaded OK
+2026-12-24 21:46:56 [INFO] [random-mutation] loading mod 'Random Mutation' v1.0.0 entrypoint=example.randommutation.RandomMutationMod
+2026-12-24 21:46:56 [INFO] [random-mutation] setting boolean 'enabled' default=true
+2026-12-24 21:46:56 [INFO] [random-mutation] setting slider 'chance' [0.0..100.0] default=10.0%
+2026-12-24 21:46:56 [INFO] [random-mutation] setting slider 'amount' [1.0..10.0] default=1.0
+2026-12-24 21:46:56 [INFO] [random-mutation] setting slider 'weight' [0.0..100.0] default=10.0
+2026-12-24 21:46:56 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 21:46:56 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.randommutation.RandomMutationHooks.onMutateCell(Ljava/lang/Object;II)V
+2026-12-24 21:46:56 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.OrganismSpawner
+2026-12-24 21:46:56 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.systems.genomics.OrganismSpawner.spawn(IFFIFFFFF)I -> example.randommutation.RandomMutationHooks.onSpawnEntry(Ljava/lang/Object;IFFIFFFFF)V
+2026-12-24 21:46:56 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.OrganismSpawner
+2026-12-24 21:46:56 [INFO] [random-mutation] return-hook(this): io.github.some_example_name.old.systems.genomics.OrganismSpawner.spawn(IFFIFFFFF)I -> example.randommutation.RandomMutationHooks.onSpawnReturn(Ljava/lang/Object;I)V
+2026-12-24 21:46:56 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.commands.UserCommandManager
+2026-12-24 21:46:56 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.commands.UserCommandManager.applyCommand(Lio/github/some_example_name/old/commands/PlayerCommand;)V -> example.randommutation.RandomMutationHooks.onApplyCommand(Ljava/lang/Object;Ljava/lang/Object;)V
+2026-12-24 21:46:56 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.commands.UserCommandManager
+2026-12-24 21:46:56 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.commands.UserCommandManager.push(Lio/github/some_example_name/old/commands/PlayerCommand;)V -> example.randommutation.RandomMutationHooks.onPushPlayer(Ljava/lang/Object;Ljava/lang/Object;)V
+2026-12-24 21:46:56 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.commands.UserCommandManager
+2026-12-24 21:46:56 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.commands.UserCommandManager.pushInternal(Lio/github/some_example_name/old/commands/PlayerCommand;)V -> example.randommutation.RandomMutationHooks.onPushInternal(Ljava/lang/Object;Ljava/lang/Object;)V
+2026-12-24 21:46:56 [INFO] [random-mutation] Random Mutation loaded (chance=10.0%, amount=1.0, weight=10.0)
+2026-12-24 21:46:56 [INFO] [random-mutation] loaded OK
+2026-12-24 21:46:56 [INFO] [bootstrap] restored 4 persisted setting value(s)
+2026-12-24 21:46:56 [INFO] [bootstrap] transformers registered: {io.github.some_example_name.old.systems.genomics.MutateManager=2, io.github.some_example_name.old.systems.genomics.CellSystem=1, io.github.some_example_name.old.systems.genomics.OrganismSpawner=2, io.github.some_example_name.old.commands.UserCommandManager=3, io.github.some_example_name.old.game.MyGame=1}
+2026-12-24 21:46:56 [INFO] [bootstrap] launching game main class io.github.some_example_name.lwjgl3.Lwjgl3Launcher through mod classloader
+2026-12-24 21:46:56 [INFO] [classloader] loaded io.github.some_example_name.old.game.MyGame with 1 transformer(s), applied=1
+2026-12-24 21:46:57 [INFO] [classloader] loaded io.github.some_example_name.old.commands.UserCommandManager with 3 transformer(s), applied=3
+2026-12-24 21:46:57 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.OrganismSpawner with 2 transformer(s), applied=2
+2026-12-24 21:46:57 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.MutateManager with 2 transformer(s), applied=2
+2026-12-24 21:46:57 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.CellSystem with 1 transformer(s), applied=1
+2026-12-24 21:55:37 [INFO] [bootstrap] Genomeia mod loader starting
+2026-12-24 21:55:37 [INFO] [bootstrap] gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test
+2026-12-24 21:55:37 [INFO] [bootstrap] modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 21:55:37 [INFO] [bootstrap] gameJar=Genomeia-0.2.4.jar
+2026-12-24 21:55:37 [INFO] [bootstrap] found 3 mod(s)
+2026-12-24 21:55:37 [INFO] [hello-mod] loading mod 'Hello Mod' v1.0.0 entrypoint=example.hellomod.HelloMod
+2026-12-24 21:55:37 [INFO] [hello-mod] Hello from HelloMod! gameDir=C:\Users\abdul\AppData\Local\Temp\opencode\genomeia-lab\game-test modsDir=C:\Users\abdul\genomeia-modloader\mods
+2026-12-24 21:55:37 [INFO] [hello-mod] wrote C:\Users\abdul\genomeia-modloader\mods\data\hello-mod\hello.txt
+2026-12-24 21:55:37 [INFO] [hello-mod] loaded OK
+2026-12-24 21:55:37 [INFO] [mutation-logger] loading mod 'Mutation Logger' v1.0.0 entrypoint=example.mutationlogger.MutationLoggerMod
+2026-12-24 21:55:37 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 21:55:37 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.mutationlogger.MutationLoggerHooks.onMutateCell()V
+2026-12-24 21:55:37 [INFO] [mutation-logger] registered transformer for io.github.some_example_name.old.systems.genomics.CellSystem
+2026-12-24 21:55:37 [INFO] [mutation-logger] hook: io.github.some_example_name.old.systems.genomics.CellSystem.genomicTransformations(II)V -> example.mutationlogger.MutationLoggerHooks.onGenomicTransformations()V
+2026-12-24 21:55:37 [INFO] [mutation-logger] MutationLogger hooks registered
+2026-12-24 21:55:37 [INFO] [mutation-logger] loaded OK
+2026-12-24 21:55:37 [INFO] [random-mutation] loading mod 'Random Mutation' v1.0.0 entrypoint=example.randommutation.RandomMutationMod
+2026-12-24 21:55:37 [INFO] [random-mutation] setting boolean 'enabled' default=true
+2026-12-24 21:55:37 [INFO] [random-mutation] setting slider 'chance' [0.0..100.0] default=10.0%
+2026-12-24 21:55:37 [INFO] [random-mutation] setting slider 'amount' [1.0..10.0] default=1.0
+2026-12-24 21:55:37 [INFO] [random-mutation] setting slider 'weight' [0.0..100.0] default=10.0
+2026-12-24 21:55:37 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.MutateManager
+2026-12-24 21:55:37 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.systems.genomics.MutateManager.mutateCell(II)V -> example.randommutation.RandomMutationHooks.onMutateCell(Ljava/lang/Object;II)V
+2026-12-24 21:55:37 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.OrganismSpawner
+2026-12-24 21:55:37 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.systems.genomics.OrganismSpawner.spawn(IFFIFFFFF)I -> example.randommutation.RandomMutationHooks.onSpawnEntry(Ljava/lang/Object;IFFIFFFFF)V
+2026-12-24 21:55:37 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.systems.genomics.OrganismSpawner
+2026-12-24 21:55:37 [INFO] [random-mutation] return-hook(this): io.github.some_example_name.old.systems.genomics.OrganismSpawner.spawn(IFFIFFFFF)I -> example.randommutation.RandomMutationHooks.onSpawnReturn(Ljava/lang/Object;I)V
+2026-12-24 21:55:37 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.commands.UserCommandManager
+2026-12-24 21:55:37 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.commands.UserCommandManager.applyCommand(Lio/github/some_example_name/old/commands/PlayerCommand;)V -> example.randommutation.RandomMutationHooks.onApplyCommand(Ljava/lang/Object;Ljava/lang/Object;)V
+2026-12-24 21:55:37 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.commands.UserCommandManager
+2026-12-24 21:55:37 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.commands.UserCommandManager.push(Lio/github/some_example_name/old/commands/PlayerCommand;)V -> example.randommutation.RandomMutationHooks.onPushPlayer(Ljava/lang/Object;Ljava/lang/Object;)V
+2026-12-24 21:55:37 [INFO] [random-mutation] registered transformer for io.github.some_example_name.old.commands.UserCommandManager
+2026-12-24 21:55:37 [INFO] [random-mutation] entry-hook(this): io.github.some_example_name.old.commands.UserCommandManager.pushInternal(Lio/github/some_example_name/old/commands/PlayerCommand;)V -> example.randommutation.RandomMutationHooks.onPushInternal(Ljava/lang/Object;Ljava/lang/Object;)V
+2026-12-24 21:55:37 [INFO] [random-mutation] Random Mutation loaded (chance=10.0%, amount=1.0, weight=10.0)
+2026-12-24 21:55:37 [INFO] [random-mutation] loaded OK
+2026-12-24 21:55:37 [INFO] [bootstrap] restored 4 persisted setting value(s)
+2026-12-24 21:55:37 [INFO] [bootstrap] transformers registered: {io.github.some_example_name.old.systems.genomics.MutateManager=2, io.github.some_example_name.old.systems.genomics.CellSystem=1, io.github.some_example_name.old.systems.genomics.OrganismSpawner=2, io.github.some_example_name.old.commands.UserCommandManager=3, io.github.some_example_name.old.game.MyGame=1}
+2026-12-24 21:55:37 [INFO] [bootstrap] launching game main class io.github.some_example_name.lwjgl3.Lwjgl3Launcher through mod classloader
+2026-12-24 21:55:37 [INFO] [classloader] loaded io.github.some_example_name.old.game.MyGame with 1 transformer(s), applied=1
+2026-12-24 21:55:38 [INFO] [classloader] loaded io.github.some_example_name.old.commands.UserCommandManager with 3 transformer(s), applied=3
+2026-12-24 21:55:38 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.OrganismSpawner with 2 transformer(s), applied=2
+2026-12-24 21:55:38 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.MutateManager with 2 transformer(s), applied=2
+2026-12-24 21:55:38 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.CellSystem with 1 transformer(s), applied=1

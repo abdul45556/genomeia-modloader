@@ -1,0 +1,191 @@
+{
+"amountOfSolarEnergy": 0.06,
+"viscosityOfTheEnvironment": 0.03,
+"tailMaxSpeedCoefficient": 0.00625,
+"finMaxSpeedCoefficient": 0.0625,
+"producerRestoreTimeTickCoefficient": 4,
+"amountOfFoodEnergy": 4,
+"rateOfEnergyTransferInLinks": 0.03,
+"rateOfEnergyTransferForPumper": 0.03,
+"rateOfPheromoneDiffusion": 0.004,
+"rateOfPheromoneDegradation": 1.6E-4,
+"theNumberOfTicksHungryCellDies": 200,
+"gravity": 0,
+"cellsSettings": {
+	"class": "java.util.LinkedHashMap",
+	"Leaf": {
+		"maxEnergy": 5,
+		"cellStiffness": 0.02,
+		"linkStiffness": 0.025,
+		"energyActionCost": 5.0E-4
+	},
+	"Fat": {
+		"maxEnergy": 10,
+		"cellStiffness": 0.01,
+		"linkStiffness": 0.0125,
+		"energyActionCost": 5.0E-4
+	},
+	"Bone": {
+		"maxEnergy": 3,
+		"cellStiffness": 0.04,
+		"linkStiffness": 0.4,
+		"energyActionCost": 5.0E-4
+	},
+	"Tail": {
+		"maxEnergy": 5,
+		"cellStiffness": 0.02,
+		"linkStiffness": 0.025,
+		"energyActionCost": 5.0E-4
+	},
+	"Controller": {
+		"maxEnergy": 5,
+		"cellStiffness": 0.02,
+		"linkStiffness": 0.025,
+		"energyActionCost": 5.0E-4
+	},
+	"Muscle": {
+		"maxEnergy": 5,
+		"cellStiffness": 0.02,
+		"linkStiffness": 0.025,
+		"energyActionCost": 5.0E-4
+	},
+	"Sucker": {
+		"maxEnergy": 8,
+		"cellStiffness": 0.2,
+		"linkStiffness": 0.025,
+		"energyActionCost": 5.0E-4
+	},
+	"Excreta": {
+		"maxEnergy": 5,
+		"cellStiffness": 0.02,
+		"linkStiffness": 0.025,
+		"energyActionCost": 5.0E-4
+	},
+	"Punisher": {
+		"maxEnergy": 5,
+		"cellStiffness": 0.02,
+		"linkStiffness": 0.025,
+		"energyActionCost": 5.0E-4
+	},
+	"Pumper": {
+		"maxEnergy": 5,
+		"cellStiffness": 0.02,
+		"linkStiffness": 0.025,
+		"energyActionCost": 5.0E-4
+	},
+	"Zygote": {
+		"maxEnergy": 10,
+		"cellStiffness": 0.02,
+		"linkStiffness": 0.0125,
+		"energyActionCost": 0
+	},
+	"Producer": {
+		"maxEnergy": 5,
+		"cellStiffness": 0.02,
+		"linkStiffness": 0.025,
+		"energyActionCost": 5.0E-4
+	},
+	"Neuron": {
+		"maxEnergy": 5,
+		"cellStiffness": 0.02,
+		"linkStiffness": 0.025,
+		"energyActionCost": 5.0E-4
+	},
+	"SuctionCup": {
+		"maxEnergy": 5,
+		"cellStiffness": 0.02,
+		"linkStiffness": 0.025,
+		"energyActionCost": 5.0E-4
+	},
+	"Sticky": {
+		"maxEnergy": 5,
+		"cellStiffness": 0.02,
+		"linkStiffness": 0.025,
+		"energyActionCost": 5.0E-4
+	},
+	"Chameleon": {
+		"maxEnergy": 5,
+		"cellStiffness": 0.02,
+		"linkStiffness": 0.025,
+		"energyActionCost": 5.0E-4
+	},
+	"Eye": {
+		"maxEnergy": 5,
+		"cellStiffness": 0.02,
+		"linkStiffness": 0.025,
+		"energyActionCost": 5.0E-4
+	},
+	"TouchTrigger": {
+		"maxEnergy": 5,
+		"cellStiffness": 0.02,
+		"linkStiffness": 0.025,
+		"energyActionCost": 5.0E-4
+	},
+	"Synapse": {
+		"maxEnergy": 5,
+		"cellStiffness": 0.02,
+		"linkStiffness": 0.025,
+		"energyActionCost": 5.0E-4
+	},
+	"PheromoneEmitter": {
+		"maxEnergy": 5,
+		"cellStiffness": 0.02,
+		"linkStiffness": 0.025,
+		"energyActionCost": 5.0E-4
+	},
+	"PheromoneSensor": {
+		"maxEnergy": 5,
+		"cellStiffness": 0.02,
+		"linkStiffness": 0.025,
+		"energyActionCost": 5.0E-4
+	},
+	"Delay": {
+		"maxEnergy": 5,
+		"cellStiffness": 0.02,
+		"linkStiffness": 0.025,
+		"energyActionCost": 5.0E-4
+	},
+	"MotorNeuron": {
+		"maxEnergy": 5,
+		"cellStiffness": 0.02,
+		"linkStiffness": 0.025,
+		"energyActionCost": 5.0E-4
+	},
+	"Breakaway": {
+		"maxEnergy": 3,
+		"cellStiffness": 0.02,
+		"linkStiffness": 0.025,
+		"energyActionCost": 5.0E-4
+	},
+	"Fin": {
+		"maxEnergy": 5,
+		"cellStiffness": 0.02,
+		"linkStiffness": 0.025,
+		"energyActionCost": 5.0E-4
+	},
+	"SpeedSensor": {
+		"maxEnergy": 5,
+		"cellStiffness": 0.02,
+		"linkStiffness": 0.025,
+		"energyActionCost": 5.0E-4
+	},
+	"FoodSensor": {
+		"maxEnergy": 5,
+		"cellStiffness": 0.02,
+		"linkStiffness": 0.025,
+		"energyActionCost": 5.0E-4
+	},
+	"Stem": {
+		"maxEnergy": 5,
+		"cellStiffness": 0.02,
+		"linkStiffness": 0.025,
+		"energyActionCost": 5.0E-4
+	},
+	"Compass": {
+		"maxEnergy": 5,
+		"cellStiffness": 0.02,
+		"linkStiffness": 0.025,
+		"energyActionCost": 5.0E-4
+	}
+}
+}

@@ -1,0 +1,6 @@
+{
+  "id": "mutation-logger",
+  "name": "Mutation Logger",
+  "version": "1.0.0",
+  "entrypoint": "example.mutationlogger.MutationLoggerMod"
+}

@@ -1,0 +1,46 @@
+[BugSession] ?????? ??????? ? C:\Users\abdul\genomeia-modloader\dist\session-1
+thread count: 16
+thread count: 16
+2026-12-24 12:09:02 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.MutateManager with 2 transformer(s), applied=2
+2026-12-24 12:09:02 [INFO] [classloader] loaded io.github.some_example_name.old.systems.genomics.CellSystem with 1 transformer(s), applied=1
+2026-12-24T12:09:03.465590 [mutation-logger] CellSystem.genomicTransformations call #1
+2026-12-24T12:09:03.466589300 [mutation-logger] CellSystem.genomicTransformations call #2
+2026-12-24T12:09:03.467591100 [mutation-logger] CellSystem.genomicTransformations call #3
+2026-12-24T12:09:03.469095600 [mutation-logger] CellSystem.genomicTransformations call #4
+2026-12-24T12:09:03.470102900 [mutation-logger] CellSystem.genomicTransformations call #5
+[TissueMicroscope] GL_RENDERER=AMD Radeon(TM) Graphics separateDye=false
+2026-12-24T12:09:04.725266800 [mutation-logger] CellSystem.genomicTransformations call #10000
+2026-12-24T12:09:05.391625100 [mutation-logger] CellSystem.genomicTransformations call #20000
+2026-12-24T12:09:06.058301300 [mutation-logger] CellSystem.genomicTransformations call #30000
+[MenuBackground] median=3.0742 ms; debug=false
+2026-12-24T12:09:06.725330800 [mutation-logger] CellSystem.genomicTransformations call #40000
+2026-12-24T12:09:07.392133200 [mutation-logger] CellSystem.genomicTransformations call #50000
+2026-12-24T12:09:08.059673500 [mutation-logger] CellSystem.genomicTransformations call #60000
+2026-12-24T12:09:08.791903800 [mutation-logger] CellSystem.genomicTransformations call #70000
+2026-12-24T12:09:09.459629800 [mutation-logger] CellSystem.genomicTransformations call #80000
+2026-12-24T12:09:10.126058100 [mutation-logger] CellSystem.genomicTransformations call #90000
+2026-12-24T12:09:10.793465900 [mutation-logger] CellSystem.genomicTransformations call #100000
+2026-12-24T12:09:11.459715700 [mutation-logger] CellSystem.genomicTransformations call #110000
+2026-12-24T12:09:12.127394600 [mutation-logger] CellSystem.genomicTransformations call #120000
+2026-12-24T12:09:12.860469900 [mutation-logger] CellSystem.genomicTransformations call #130000
+2026-12-24T12:09:13.527494 [mutation-logger] CellSystem.genomicTransformations call #140000
+2026-12-24T12:09:14.194659900 [mutation-logger] CellSystem.genomicTransformations call #150000
+2026-12-24T12:09:14.861575700 [mutation-logger] CellSystem.genomicTransformations call #160000
+2026-12-24T12:09:15.527957700 [mutation-logger] CellSystem.genomicTransformations call #170000
+2026-12-24T12:09:16.195600900 [mutation-logger] CellSystem.genomicTransformations call #180000
+2026-12-24T12:09:16.928570100 [mutation-logger] CellSystem.genomicTransformations call #190000
+2026-12-24T12:09:17.596359200 [mutation-logger] CellSystem.genomicTransformations call #200000
+2026-12-24T12:09:18.262599800 [mutation-logger] CellSystem.genomicTransformations call #210000
+2026-12-24T12:09:18.929505 [mutation-logger] CellSystem.genomicTransformations call #220000
+2026-12-24T12:09:19.596852500 [mutation-logger] CellSystem.genomicTransformations call #230000
+2026-12-24T12:09:20.263691800 [mutation-logger] CellSystem.genomicTransformations call #240000
+2026-12-24T12:09:20.996676900 [mutation-logger] CellSystem.genomicTransformations call #250000
+2026-12-24T12:09:21.663805500 [mutation-logger] CellSystem.genomicTransformations call #260000
+2026-12-24T12:09:22.331036800 [mutation-logger] CellSystem.genomicTransformations call #270000
+2026-12-24T12:09:22.997882400 [mutation-logger] CellSystem.genomicTransformations call #280000
+2026-12-24T12:09:23.664921700 [mutation-logger] CellSystem.genomicTransformations call #290000
+2026-12-24T12:09:24.332343900 [mutation-logger] CellSystem.genomicTransformations call #300000
+2026-12-24T12:09:25.065034100 [mutation-logger] CellSystem.genomicTransformations call #310000
+2026-12-24T12:09:25.732113100 [mutation-logger] CellSystem.genomicTransformations call #320000
+2026-12-24T12:09:26.399135800 [mutation-logger] CellSystem.genomicTransformations call #330000
+2026-12-24T12:09:27.066868600 [mutation-logger] CellSystem.genomicTransformations call #340000

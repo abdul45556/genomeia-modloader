@@ -1,0 +1,6 @@
+{
+  "id": "random-mutation",
+  "name": "Random Mutation",
+  "version": "1.0.0",
+  "entrypoint": "example.randommutation.RandomMutationMod"
+}
